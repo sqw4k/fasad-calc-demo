@@ -21,6 +21,7 @@
   const diagSim500Btn = document.getElementById("diag-sim-500-btn");
 
   const pageMode = document.body?.dataset?.pageMode || "qa";
+  const jurisdiction = (document.body?.dataset?.jurisdiction || "BY").toUpperCase();
   const params = typeof URLSearchParams !== "undefined" ? new URLSearchParams(window.location.search) : null;
 
   // In showcase mode keep hostile.css disabled by default; allow ?qa=1 to reveal diagnostics
@@ -59,9 +60,7 @@
     toggleBtn.addEventListener("click", () => {
       const nextDisabled = !hostileLink.disabled;
       const isHostileOn = !nextDisabled;
-      if (isHostileOn) {
-        hostileLink.media = "all";
-      }
+      hostileLink.media = isHostileOn ? "all" : "not all";
       hostileLink.disabled = nextDisabled;
       toggleBtn.setAttribute("aria-pressed", String(isHostileOn));
       toggleBtn.textContent = isHostileOn
@@ -90,13 +89,15 @@
           parsedSpec = rawSpec;
         }
       }
+      const consentKey = jurisdiction === "RU" ? "pdn_consent_152fz" : "pdn_consent_99z";
       const preview = {
         submitted_at: new Date().toISOString(),
         transport: "host_native_form_hidden_field (zero api.telegram.org)",
+        jurisdiction,
         client_name: fd.get("client_name"),
         client_phone: fd.get("client_phone"),
         client_comment: fd.get("client_comment"),
-        pdn_consent_99z: fd.get("pdn_consent") === "on",
+        [consentKey]: fd.get("pdn_consent") === "on",
         calc_spec: parsedSpec,
       };
       payloadPre.textContent = JSON.stringify(preview, null, 2);

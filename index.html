@@ -13,28 +13,28 @@
     </style>
     <link rel="stylesheet" href="./styles.css" />
     <!-- Hostile client CSS is ON in qa mode and OFF by default in showcase mode -->
-    <link id="hostile-css" rel="stylesheet" href="./hostile.css" />
+    <link id="hostile-css" rel="stylesheet" href="./hostile.css" media="not all" />
     <!-- 1-line widget embed (same-origin, zero Cloudflare / external CDN) -->
     <script src="./assets/widget.iife.js" defer></script>
   </head>
-  <body data-page-mode="qa">
+  <body data-page-mode="showcase" data-jurisdiction="RU">
     <header class="site-header">
       <div class="site-container header-inner">
         <div class="brand-mark">
           <span class="brand-dot" aria-hidden="true"></span>
           <div>
             <strong class="brand-name">Акрил-Фасад Тест (Полигон №1)</strong>
-            <span class="brand-tag">Тестовый сайт-полигон (Tilda / WordPress)</span>
+            <span class="brand-tag">Онлайн-расчет и заказ фасадов МДФ</span>
           </div>
         </div>
-        <div class="header-actions">
+        <div class="header-actions" hidden>
           <button
             type="button"
             id="toggle-hostile-css"
             class="site-toggle-btn"
-            aria-pressed="true"
+            aria-pressed="false"
           >
-            Враждебный CSS заказчика: ВКЛ
+            Враждебный CSS заказчика: ВЫКЛ (Обычный CSS)
           </button>
         </div>
       </div>
@@ -44,7 +44,7 @@
       <!-- Product Hero & Specs -->
       <section class="site-card hero-card" aria-labelledby="hero-title">
         <div>
-          <span class="site-pill">Вертикаль №1 · Фасады МДФ (Единое Ядро v2.4)</span>
+          <span class="site-pill">Фасады МДФ на заказ · Онлайн-калькулятор</span>
           <h1 id="hero-title" class="site-h1">Мебельные фасады МДФ на заказ по вашим размерам</h1>
           <p class="site-lead">
             Интерактивный 2D-расчет с проверкой допусков станка, автоматической присадкой петель ∅35,
@@ -85,7 +85,7 @@
       <section class="site-card" aria-labelledby="lead-form-title">
         <h2 id="lead-form-title" class="site-h2">Отправить спецификацию на расчет технологу</h2>
         <p class="site-muted">
-          Имитация штатной формы Tilda / WordPress CF7 (вне Shadow DOM). Виджет автоматически синхронизирует JSON-спецификацию в скрытое поле <code>input[name="calc_spec"]</code>. Прямые вызовы <code>api.telegram.org</code> в клиентском коде запрещены.
+          Оставьте контакты — текущая спецификация и параметры расчета из калькулятора автоматически прикрепятся к заявке.
         </p>
 
         <form id="host-lead-form" class="host-form" method="post" action="#lead-preview">
@@ -113,7 +113,7 @@
                 autocomplete="tel"
                 inputmode="tel"
                 required
-                placeholder="+375 (29) 123-45-67"
+                placeholder="+7 (999) 123-45-67"
               />
             </div>
           </div>
@@ -124,16 +124,16 @@
               id="lead-comment"
               name="client_comment"
               rows="2"
-              placeholder="Например: нужна доставка в Минск, фрезеровка по эскизу"
+              placeholder="Например: нужна доставка по Москве, фрезеровка по эскизу"
             ></textarea>
           </div>
 
           <div class="consent-row">
             <input id="lead-consent" name="pdn_consent" type="checkbox" required />
             <label for="lead-consent">
-              Я согласен(на) на обработку и трансграничную передачу персональных данных в соответствии с
+              Я согласен(на) на обработку персональных данных в соответствии с
               <button type="button" id="open-pdn-policy" class="link-btn">
-                Политикой обработки ПДн (Закон РБ № 99-З)
+                Политикой обработки персональных данных (152-ФЗ)
               </button>
             </label>
           </div>
@@ -144,16 +144,16 @@
         </form>
 
         <div id="lead-payload-preview" class="payload-preview" hidden aria-live="polite">
-          <h3>Реально отправляемый payload формы (без утечки токенов)</h3>
+          <h3>Сформированная заявка (предпросмотр)</h3>
           <pre id="lead-payload-json"></pre>
         </div>
       </section>
 
       <!-- PDF Samples -->
       <section class="site-card" aria-labelledby="samples-title">
-        <h2 id="samples-title" class="site-h2">Образцы PDF из Модуля 2 (Typst v0.15.1 + PyMuPDF QA)</h2>
+        <h2 id="samples-title" class="site-h2">Прайс-листы и технические паспорта (PDF)</h2>
         <p class="site-muted">
-          Сгенерированы офлайн из того же самого <code>catalog_core.json</code> с пересчетом дилерских скидок/наценок в целых копейках и локальными векторными QR-кодами.
+          Актуальные прайс-листы для партнеров и технические паспорта серий в формате PDF.
         </p>
         <div class="samples-grid">
           <a class="sample-card" href="./samples/datasheet_AKR-FAS-BRA-GLS-3338.pdf" target="_blank" rel="noopener">
@@ -180,7 +180,7 @@
       </section>
 
       <!-- Collapsible Mobile QA Diagnostic Panel -->
-      <details class="site-card diag-panel" id="diag-panel">
+      <details class="site-card diag-panel" id="diag-panel" hidden>
         <summary class="diag-summary">
           Диагностическая панель (для живого теста iOS Safari / Telegram WKWebView / Android)
         </summary>
@@ -223,21 +223,20 @@
 
     <footer class="site-footer">
       <div class="site-container">
-        <span>Акрил-Фасад Тест (Полигон №1) · Полигон проверки v2.4 (Single-Origin, Zero Cloudflare, Zero CDN)</span>
+        <span>Акрил-Фасад Тест (Полигон №1) · Онлайн-калькулятор мебельных фасадов</span>
       </div>
     </footer>
 
-    <!-- Native <dialog> for Belarus Law 99-З Privacy Policy -->
+    <!-- Native <dialog> for Privacy Policy (RU) -->
     <dialog id="pdn-dialog" class="pdn-dialog">
-      <h3>Политика обработки персональных данных (Закон РБ № 99-З)</h3>
+      <h3>Политика обработки персональных данных (152-ФЗ)</h3>
       <p>
         Расчет стоимости и генерация PDF-КП выполняются локально в браузере пользователя.
         Персональные данные (имя, телефон) передаются исключительно в штатную форму заказчика
         после вашего явного согласия (чекбокс).
       </p>
       <p>
-        При использовании внешних облачных форм (Tilda) или мессенджеров (Telegram) осуществляется
-        трансграничная передача данных в соответствии со ст. 9 Закона Республики Беларусь № 99-З.
+        Обработка персональных данных осуществляется в соответствии с Федеральным законом РФ от 27.07.2006 № 152-ФЗ «О персональных данных». Калькулятор не отправляет данные на сторонние зарубежные серверы и не использует прямые вызовы мессенджеров из браузера.
       </p>
       <button type="button" id="close-pdn-dialog" class="host-submit-btn">Закрыть</button>
     </dialog>
