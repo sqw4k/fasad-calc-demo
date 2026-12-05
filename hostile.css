@@ -58,80 +58,104 @@ table {
 }
 
 /* Keep the demo-site's own outer chrome readable on 375px while leaving global hostility active */
-.site-header, .page-intro, .specs-grid, .site-card, .site-footer, .pdn-dialog {
+.site-header,
+.site-container,
+.page-intro,
+.specs-grid,
+.site-section,
+.lead-spec-summary,
+.samples-grid,
+.diag-panel,
+.site-footer,
+.pdn-dialog {
   box-sizing: border-box !important;
   font-size: 16px !important;
   line-height: 1.5 !important;
-  color: #171c1b !important;
+  color: #1e1d1a !important;
   letter-spacing: normal !important;
   text-transform: none !important;
   font-family: system-ui, -apple-system, sans-serif !important;
 }
 
 .site-header {
-  background: #ffffff !important;
-  color: #171c1b !important;
+  background: #f6f3ee !important;
+  color: #1e1d1a !important;
 }
 
 .site-header *,
 .page-intro *,
-.site-card h1,
-.site-card h2,
-.site-card h3,
-.site-card label,
+.site-section *,
+.site-footer *,
+.pdn-dialog * {
+  box-sizing: border-box !important;
+}
+
+.site-header *,
+.page-intro *,
+.site-section h1,
+.site-section h2,
+.site-section h3,
+.site-section label,
 .pdn-dialog h3 {
   text-transform: none !important;
   letter-spacing: normal !important;
 }
 
-.site-header .brand-name {
-  color: #171c1b !important;
+.site-header .brand-name,
+.site-header .header-phone {
+  color: #1e1d1a !important;
 }
 
 .site-header .brand-tag,
 .site-header .header-contacts {
-  color: #55605d !important;
+  color: #6e6961 !important;
+}
+
+.site-header .brand-logo img {
+  height: 30px !important;
+  width: auto !important;
+  max-width: none !important;
 }
 
 .site-header button:hover,
-.site-card button:hover,
-.site-card input:focus,
+.site-section button:hover,
+.site-section input:focus,
 .pdn-dialog button:hover {
   transform: none !important;
   z-index: auto !important;
 }
 
 .site-header button.site-toggle-btn,
-.site-card button.host-submit-btn,
-.site-card button.diag-btn,
-.site-card button.link-btn,
+.site-section button.host-submit-btn,
+.site-section button.diag-btn,
+.site-section button.link-btn,
 .pdn-dialog button.host-submit-btn {
   padding: 8px 14px !important;
-  border: 1px solid #8b9492 !important;
+  border: 1px solid #cfc7ba !important;
   text-transform: none !important;
   letter-spacing: normal !important;
   font-family: system-ui, sans-serif !important;
 }
 
 .site-header button.site-toggle-btn {
-  background: #dc2626 !important;
+  background: #b91c1c !important;
   color: #ffffff !important;
-  border-color: #b91c1c !important;
+  border-color: #991b1b !important;
 }
 
-.site-card button.host-submit-btn,
+.site-section button.host-submit-btn,
 .pdn-dialog button.host-submit-btn {
   background: var(--site-accent, #1e40af) !important;
   color: #ffffff !important;
   border-color: transparent !important;
 }
 
-.site-card button.diag-btn {
+.site-section button.diag-btn {
   background: #ffffff !important;
-  color: #171c1b !important;
+  color: #1e1d1a !important;
 }
 
-.site-card button.link-btn {
+.site-section button.link-btn {
   display: inline !important;
   text-align: left !important;
   vertical-align: baseline !important;
@@ -141,18 +165,18 @@ table {
   padding: 0 !important;
 }
 
-.site-card .host-field input,
-.site-card .host-field textarea {
+.site-section .host-field input,
+.site-section .host-field textarea {
   box-sizing: border-box !important;
   width: 100% !important;
   background: #ffffff !important;
-  color: #171c1b !important;
-  border: 1px solid #8b9492 !important;
+  color: #1e1d1a !important;
+  border: 1px solid #cfc7ba !important;
 }
 
-.site-card .consent-row input[type="checkbox"] {
+.site-section .consent-row input[type="checkbox"] {
   width: 20px !important;
   height: 20px !important;
   background: #ffffff !important;
-  border: 1px solid #6a7471 !important;
+  border: 1px solid #8c867d !important;
 }
