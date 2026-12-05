@@ -12,7 +12,7 @@
     },
     "rates_source": "offline_fixed",
     "rates_fetched_at": "2026-03-26T10:00:00+03:00",
-    "updated_at": "2026-12-05T20:19:49+03:00",
+    "updated_at": "2026-12-05T21:19:24+03:00",
     "branding": {
       "accent_color": "#0F766E",
       "accent_text_color": "#FFFFFF",
@@ -862,61 +862,81 @@
       "id": "hinge_cup",
       "name": "Присадка под петлю ∅35",
       "unit": "pcs",
-      "price": 79.0
+      "price": 79.0,
+      "exclusive_group": null,
+      "min_height_mm": null
     },
     {
       "id": "showcase_cutout",
       "name": "Витрина с выборкой и штапиками",
       "unit": "item",
-      "price": 1024.0
+      "price": 1024.0,
+      "exclusive_group": null,
+      "min_height_mm": null
     },
     {
       "id": "patina_base",
       "name": "Патина базовая",
       "unit": "m2",
-      "price": 2835.0
+      "price": 2835.0,
+      "exclusive_group": "patina",
+      "min_height_mm": null
     },
     {
       "id": "patina_ral",
       "name": "Патина по RAL / NCS / CS",
       "unit": "m2",
-      "price": 3229.0
+      "price": 3229.0,
+      "exclusive_group": "patina",
+      "min_height_mm": null
     },
     {
       "id": "integrated_handle",
       "name": "Интегрированная ручка к модели",
       "unit": "m2",
-      "price": 2205.0
+      "price": 2205.0,
+      "exclusive_group": null,
+      "min_height_mm": null
     },
     {
       "id": "two_colors",
       "name": "Покраска в 2 цвета",
       "unit": "pct_material",
-      "price": 25.0
+      "price": 25.0,
+      "exclusive_group": null,
+      "min_height_mm": null
     },
     {
       "id": "back_edge_paint",
       "name": "Покраска с заходом на тыльную сторону 100 мм",
       "unit": "pct_material",
-      "price": 20.0
+      "price": 20.0,
+      "exclusive_group": null,
+      "min_height_mm": null
     },
     {
       "id": "high_durability_lacquer",
       "name": "Лак высокой прочности",
       "unit": "pct_material",
-      "price": 20.0
+      "price": 20.0,
+      "exclusive_group": null,
+      "min_height_mm": null
     },
     {
       "id": "brass_molding",
       "name": "Молдинг латунь 10 мм (по периметру)",
       "unit": "lm_perimeter",
-      "price": 2993.0
+      "price": 2993.0,
+      "exclusive_group": null,
+      "min_height_mm": null
     },
     {
       "id": "tensioner",
       "name": "Натяжитель с установкой (от 2000 мм)",
       "unit": "item",
-      "price": 4883.0
+      "price": 4883.0,
+      "exclusive_group": null,
+      "min_height_mm": 2000
     }
   ],
   "dealers": [
