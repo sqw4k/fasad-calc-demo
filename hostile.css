@@ -104,7 +104,7 @@ table {
 
 .site-card button.host-submit-btn,
 .pdn-dialog button.host-submit-btn {
-  background: #1e40af !important;
+  background: var(--site-accent, #1e40af) !important;
   color: #ffffff !important;
 }
 
@@ -114,8 +114,11 @@ table {
 }
 
 .site-card button.link-btn {
+  display: inline !important;
+  text-align: left !important;
+  vertical-align: baseline !important;
   background: transparent !important;
-  color: #1e40af !important;
+  color: var(--site-accent, #1e40af) !important;
   border: 0 !important;
   padding: 0 !important;
 }

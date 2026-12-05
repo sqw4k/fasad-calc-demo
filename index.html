@@ -5,13 +5,19 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="format-detection" content="telephone=no" />
     <title>Крашеные фасады МДФ на заказ — Акрил-Фасад Тест (Полигон №1)</title>
+    <style id="site-brand-theme">
+      :root {
+        --site-accent: #0F766E;
+        --site-accent-soft: #F4F8F7;
+      }
+    </style>
     <link rel="stylesheet" href="./styles.css" />
-    <!-- Hostile client CSS is ON by default to prove Shadow DOM + EngCalcInter isolation -->
+    <!-- Hostile client CSS is ON in qa mode and OFF by default in showcase mode -->
     <link id="hostile-css" rel="stylesheet" href="./hostile.css" />
     <!-- 1-line widget embed (same-origin, zero Cloudflare / external CDN) -->
     <script src="./assets/widget.iife.js" defer></script>
   </head>
-  <body>
+  <body data-page-mode="qa">
     <header class="site-header">
       <div class="site-container header-inner">
         <div class="brand-mark">
@@ -75,13 +81,11 @@
         ></eng-calc-widget>
       </section>
 
-      <!-- External Host Lead Form (Tilda / WordPress CF7 imitation — outside Shadow DOM) -->
+      <!-- External Host Lead Form -->
       <section class="site-card" aria-labelledby="lead-form-title">
         <h2 id="lead-form-title" class="site-h2">Отправить спецификацию на расчет технологу</h2>
         <p class="site-muted">
-          Имитация штатной формы Tilda / WordPress CF7 (вне Shadow DOM). Виджет автоматически
-          синхронизирует JSON-спецификацию в скрытое поле <code>input[name="calc_spec"]</code>.
-          Прямые вызовы <code>api.telegram.org</code> в клиентском коде запрещены.
+          Имитация штатной формы Tilda / WordPress CF7 (вне Shadow DOM). Виджет автоматически синхронизирует JSON-спецификацию в скрытое поле <code>input[name="calc_spec"]</code>. Прямые вызовы <code>api.telegram.org</code> в клиентском коде запрещены.
         </p>
 
         <form id="host-lead-form" class="host-form" method="post" action="#lead-preview">
@@ -145,12 +149,11 @@
         </div>
       </section>
 
-      <!-- Typst Generated PDF Samples -->
+      <!-- PDF Samples -->
       <section class="site-card" aria-labelledby="samples-title">
         <h2 id="samples-title" class="site-h2">Образцы PDF из Модуля 2 (Typst v0.15.1 + PyMuPDF QA)</h2>
         <p class="site-muted">
-          Сгенерированы офлайн из того же самого <code>catalog_core.json</code> с пересчетом дилерских
-          скидок/наценок в целых копейках и локальными векторными QR-кодами.
+          Сгенерированы офлайн из того же самого <code>catalog_core.json</code> с пересчетом дилерских скидок/наценок в целых копейках и локальными векторными QR-кодами.
         </p>
         <div class="samples-grid">
           <a class="sample-card" href="./samples/datasheet_AKR-FAS-BRA-GLS-3338.pdf" target="_blank" rel="noopener">

@@ -19,7 +19,7 @@ html, body {
   background: #0f172a;
   color: #f8fafc;
   padding: 14px 0;
-  border-bottom: 3px solid #1e40af;
+  border-bottom: 3px solid var(--site-accent, #1e40af);
 }
 
 .header-inner {
@@ -40,7 +40,7 @@ html, body {
   width: 14px;
   height: 14px;
   border-radius: 4px;
-  background: #38bdf8;
+  background: var(--site-accent, #1e40af);
   flex-shrink: 0;
 }
 
@@ -91,8 +91,8 @@ html, body {
   display: inline-block;
   padding: 4px 10px;
   border-radius: 999px;
-  background: #dbeafe;
-  color: #1e40af;
+  background: var(--site-accent-soft, #dbeafe);
+  color: var(--site-accent, #1e40af);
   font-size: 0.8rem;
   font-weight: 700;
   margin-bottom: 8px;
@@ -197,10 +197,13 @@ html, body {
 }
 
 .link-btn {
+  display: inline;
+  text-align: left;
+  vertical-align: baseline;
   background: none;
   border: 0;
   padding: 0;
-  color: #1e40af;
+  color: var(--site-accent, #1e40af);
   text-decoration: underline;
   font: inherit;
   cursor: pointer;
@@ -212,7 +215,7 @@ html, body {
   padding: 10px 20px;
   border-radius: 9px;
   border: 0;
-  background: #1e40af;
+  background: var(--site-accent, #1e40af);
   color: #ffffff;
   font-weight: 700;
   font-size: 0.95rem;
@@ -260,7 +263,7 @@ html, body {
 }
 
 .sample-card strong {
-  color: #1e40af;
+  color: var(--site-accent, #1e40af);
 }
 
 .sample-card span {

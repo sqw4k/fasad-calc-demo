@@ -2,6 +2,8 @@
 (() => {
   const hostileLink = document.getElementById("hostile-css");
   const toggleBtn = document.getElementById("toggle-hostile-css");
+  const headerActions = document.querySelector(".header-actions");
+  const diagPanel = document.getElementById("diag-panel");
   const widget = document.getElementById("facade-calculator");
   const form = document.getElementById("host-lead-form");
   const payloadBox = document.getElementById("lead-payload-preview");
@@ -18,9 +20,27 @@
   const diagRefreshBtn = document.getElementById("diag-refresh-btn");
   const diagSim500Btn = document.getElementById("diag-sim-500-btn");
 
+  const pageMode = document.body?.dataset?.pageMode || "qa";
+  const params = typeof URLSearchParams !== "undefined" ? new URLSearchParams(window.location.search) : null;
+
+  // In showcase mode keep hostile.css disabled by default; allow ?qa=1 to reveal diagnostics
+  if (pageMode === "showcase") {
+    if (hostileLink) {
+      hostileLink.disabled = true;
+    }
+    if (params && params.get("qa") === "1") {
+      if (diagPanel) {
+        diagPanel.hidden = false;
+        diagPanel.open = true;
+      }
+      if (headerActions) {
+        headerActions.hidden = false;
+      }
+    }
+  }
+
   // Forward QR deep-link query params (?dealer=..., ?sku=..., ?currency=...) into <eng-calc-widget>
-  if (widget && typeof URLSearchParams !== "undefined") {
-    const params = new URLSearchParams(window.location.search);
+  if (widget && params) {
     const dealerParam = params.get("dealer");
     const skuParam = params.get("sku");
     const currencyParam = params.get("currency");
@@ -38,8 +58,11 @@
   if (toggleBtn && hostileLink) {
     toggleBtn.addEventListener("click", () => {
       const nextDisabled = !hostileLink.disabled;
-      hostileLink.disabled = nextDisabled;
       const isHostileOn = !nextDisabled;
+      if (isHostileOn) {
+        hostileLink.media = "all";
+      }
+      hostileLink.disabled = nextDisabled;
       toggleBtn.setAttribute("aria-pressed", String(isHostileOn));
       toggleBtn.textContent = isHostileOn
         ? "Враждебный CSS заказчика: ВКЛ"

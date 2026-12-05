@@ -12,7 +12,7 @@
     },
     "rates_source": "offline_fixed",
     "rates_fetched_at": "2026-03-26T10:00:00+03:00",
-    "updated_at": "2026-12-05T21:19:24+03:00",
+    "updated_at": "2026-12-05T22:15:11+03:00",
     "branding": {
       "accent_color": "#0F766E",
       "accent_text_color": "#FFFFFF",
@@ -158,7 +158,7 @@
       "name": "Интегра эмаль/ручка шпон, 22мм* (Мат)",
       "price_m2": 16380.0,
       "hex": "#ECEAE4",
-      "weight_kg_m2": 14.5,
+      "weight_kg_m2": 16.8,
       "lead_time_days": 26,
       "thickness_mm": 22,
       "finish": "Мат"
@@ -169,7 +169,7 @@
       "name": "Интегра эмаль/ручка шпон, 22мм* (Глянец)",
       "price_m2": 17325.0,
       "hex": "#F4F7FA",
-      "weight_kg_m2": 14.5,
+      "weight_kg_m2": 16.8,
       "lead_time_days": 26,
       "thickness_mm": 22,
       "finish": "Глянец"
@@ -180,7 +180,7 @@
       "name": "Интегра эмаль/ручка шпон, 22мм* (Перламутр мат)",
       "price_m2": 18018.0,
       "hex": "#DDD6CE",
-      "weight_kg_m2": 14.5,
+      "weight_kg_m2": 16.8,
       "lead_time_days": 26,
       "thickness_mm": 22,
       "finish": "Перламутр мат"
@@ -224,7 +224,7 @@
       "name": "Категория 2 (Мат)",
       "price_m2": 15057.0,
       "hex": "#ECEAE4",
-      "weight_kg_m2": 14.5,
+      "weight_kg_m2": 16.8,
       "lead_time_days": 26,
       "thickness_mm": 22,
       "finish": "Мат"
@@ -235,7 +235,7 @@
       "name": "Категория 2 (Глянец)",
       "price_m2": 17467.0,
       "hex": "#F4F7FA",
-      "weight_kg_m2": 14.5,
+      "weight_kg_m2": 16.8,
       "lead_time_days": 26,
       "thickness_mm": 22,
       "finish": "Глянец"
@@ -246,7 +246,7 @@
       "name": "Категория 2 (Перламутр мат)",
       "price_m2": 18066.0,
       "hex": "#DDD6CE",
-      "weight_kg_m2": 14.5,
+      "weight_kg_m2": 16.8,
       "lead_time_days": 26,
       "thickness_mm": 22,
       "finish": "Перламутр мат"
@@ -279,7 +279,7 @@
       "name": "Категория 4 (Мат)",
       "price_m2": 16538.0,
       "hex": "#ECEAE4",
-      "weight_kg_m2": 14.5,
+      "weight_kg_m2": 16.8,
       "lead_time_days": 26,
       "thickness_mm": 22,
       "finish": "Мат"
@@ -290,7 +290,7 @@
       "name": "Категория 4 (Глянец)",
       "price_m2": 17562.0,
       "hex": "#F4F7FA",
-      "weight_kg_m2": 14.5,
+      "weight_kg_m2": 16.8,
       "lead_time_days": 26,
       "thickness_mm": 22,
       "finish": "Глянец"
@@ -301,7 +301,7 @@
       "name": "Категория 4 (Перламутр мат)",
       "price_m2": 17483.0,
       "hex": "#DDD6CE",
-      "weight_kg_m2": 14.5,
+      "weight_kg_m2": 16.8,
       "lead_time_days": 26,
       "thickness_mm": 22,
       "finish": "Перламутр мат"
@@ -346,7 +346,7 @@
       "price_m2": 15987.0,
       "hex": "#ECEAE4",
       "weight_kg_m2": 14.5,
-      "lead_time_days": 26,
+      "lead_time_days": 30,
       "thickness_mm": 19,
       "finish": "Мат"
     },
@@ -357,7 +357,7 @@
       "price_m2": 18940.0,
       "hex": "#C5A27B",
       "weight_kg_m2": 14.5,
-      "lead_time_days": 26,
+      "lead_time_days": 30,
       "thickness_mm": 19,
       "finish": "Шпон ясеня"
     },
@@ -368,7 +368,7 @@
       "price_m2": 15987.0,
       "hex": "#ECEAE4",
       "weight_kg_m2": 14.5,
-      "lead_time_days": 26,
+      "lead_time_days": 30,
       "thickness_mm": 19,
       "finish": "Мат"
     },
@@ -379,7 +379,7 @@
       "price_m2": 18940.0,
       "hex": "#C5A27B",
       "weight_kg_m2": 14.5,
-      "lead_time_days": 26,
+      "lead_time_days": 30,
       "thickness_mm": 19,
       "finish": "Шпон ясеня"
     },
@@ -390,7 +390,7 @@
       "price_m2": 15987.0,
       "hex": "#ECEAE4",
       "weight_kg_m2": 14.5,
-      "lead_time_days": 26,
+      "lead_time_days": 30,
       "thickness_mm": 19,
       "finish": "Мат"
     },
@@ -401,7 +401,7 @@
       "price_m2": 18940.0,
       "hex": "#C5A27B",
       "weight_kg_m2": 14.5,
-      "lead_time_days": 26,
+      "lead_time_days": 30,
       "thickness_mm": 19,
       "finish": "Шпон ясеня"
     },
@@ -411,8 +411,8 @@
       "name": "Баско (не делаем с импостом) (Мат)",
       "price_m2": 17877.0,
       "hex": "#ECEAE4",
-      "weight_kg_m2": 14.5,
-      "lead_time_days": 26,
+      "weight_kg_m2": 16.8,
+      "lead_time_days": 30,
       "thickness_mm": 22,
       "finish": "Мат"
     },
@@ -423,7 +423,7 @@
       "price_m2": 19609.0,
       "hex": "#ECEAE4",
       "weight_kg_m2": 14.5,
-      "lead_time_days": 26,
+      "lead_time_days": 30,
       "thickness_mm": 19,
       "finish": "Мат"
     },
@@ -434,7 +434,7 @@
       "price_m2": 21074.0,
       "hex": "#C5A27B",
       "weight_kg_m2": 14.5,
-      "lead_time_days": 26,
+      "lead_time_days": 30,
       "thickness_mm": 19,
       "finish": "Шпон ясеня"
     },
@@ -445,7 +445,7 @@
       "price_m2": 15987.0,
       "hex": "#ECEAE4",
       "weight_kg_m2": 14.5,
-      "lead_time_days": 26,
+      "lead_time_days": 30,
       "thickness_mm": 19,
       "finish": "Мат"
     },
@@ -456,7 +456,7 @@
       "price_m2": 18940.0,
       "hex": "#C5A27B",
       "weight_kg_m2": 14.5,
-      "lead_time_days": 26,
+      "lead_time_days": 30,
       "thickness_mm": 19,
       "finish": "Шпон ясеня"
     },
@@ -467,7 +467,7 @@
       "price_m2": 15987.0,
       "hex": "#ECEAE4",
       "weight_kg_m2": 14.5,
-      "lead_time_days": 26,
+      "lead_time_days": 30,
       "thickness_mm": 19,
       "finish": "Мат"
     },
@@ -478,7 +478,7 @@
       "price_m2": 18940.0,
       "hex": "#C5A27B",
       "weight_kg_m2": 14.5,
-      "lead_time_days": 26,
+      "lead_time_days": 30,
       "thickness_mm": 19,
       "finish": "Шпон ясеня"
     },
@@ -489,7 +489,7 @@
       "price_m2": 15987.0,
       "hex": "#ECEAE4",
       "weight_kg_m2": 14.5,
-      "lead_time_days": 26,
+      "lead_time_days": 30,
       "thickness_mm": 19,
       "finish": "Мат"
     },
@@ -500,7 +500,7 @@
       "price_m2": 18940.0,
       "hex": "#C5A27B",
       "weight_kg_m2": 14.5,
-      "lead_time_days": 26,
+      "lead_time_days": 30,
       "thickness_mm": 19,
       "finish": "Шпон ясеня"
     },
@@ -511,7 +511,7 @@
       "price_m2": 15987.0,
       "hex": "#ECEAE4",
       "weight_kg_m2": 14.5,
-      "lead_time_days": 26,
+      "lead_time_days": 30,
       "thickness_mm": 19,
       "finish": "Мат"
     },
@@ -522,7 +522,7 @@
       "price_m2": 18940.0,
       "hex": "#C5A27B",
       "weight_kg_m2": 14.5,
-      "lead_time_days": 26,
+      "lead_time_days": 30,
       "thickness_mm": 19,
       "finish": "Шпон ясеня"
     },
@@ -533,7 +533,7 @@
       "price_m2": 15987.0,
       "hex": "#ECEAE4",
       "weight_kg_m2": 14.5,
-      "lead_time_days": 26,
+      "lead_time_days": 30,
       "thickness_mm": 19,
       "finish": "Мат"
     },
@@ -544,7 +544,7 @@
       "price_m2": 18940.0,
       "hex": "#C5A27B",
       "weight_kg_m2": 14.5,
-      "lead_time_days": 26,
+      "lead_time_days": 30,
       "thickness_mm": 19,
       "finish": "Шпон ясеня"
     },
@@ -555,7 +555,7 @@
       "price_m2": 15987.0,
       "hex": "#ECEAE4",
       "weight_kg_m2": 14.5,
-      "lead_time_days": 26,
+      "lead_time_days": 30,
       "thickness_mm": 19,
       "finish": "Мат"
     },
@@ -566,7 +566,7 @@
       "price_m2": 18940.0,
       "hex": "#C5A27B",
       "weight_kg_m2": 14.5,
-      "lead_time_days": 26,
+      "lead_time_days": 30,
       "thickness_mm": 19,
       "finish": "Шпон ясеня"
     },
@@ -577,7 +577,7 @@
       "price_m2": 15987.0,
       "hex": "#ECEAE4",
       "weight_kg_m2": 14.5,
-      "lead_time_days": 26,
+      "lead_time_days": 30,
       "thickness_mm": 19,
       "finish": "Мат"
     },
@@ -588,7 +588,7 @@
       "price_m2": 18940.0,
       "hex": "#C5A27B",
       "weight_kg_m2": 14.5,
-      "lead_time_days": 26,
+      "lead_time_days": 30,
       "thickness_mm": 19,
       "finish": "Шпон ясеня"
     },
@@ -599,7 +599,7 @@
       "price_m2": 15987.0,
       "hex": "#ECEAE4",
       "weight_kg_m2": 14.5,
-      "lead_time_days": 26,
+      "lead_time_days": 30,
       "thickness_mm": 19,
       "finish": "Мат"
     },
@@ -610,7 +610,7 @@
       "price_m2": 18940.0,
       "hex": "#C5A27B",
       "weight_kg_m2": 14.5,
-      "lead_time_days": 26,
+      "lead_time_days": 30,
       "thickness_mm": 19,
       "finish": "Шпон ясеня"
     },
@@ -621,7 +621,7 @@
       "price_m2": 15987.0,
       "hex": "#ECEAE4",
       "weight_kg_m2": 14.5,
-      "lead_time_days": 26,
+      "lead_time_days": 30,
       "thickness_mm": 19,
       "finish": "Мат"
     },
@@ -632,7 +632,7 @@
       "price_m2": 18940.0,
       "hex": "#C5A27B",
       "weight_kg_m2": 14.5,
-      "lead_time_days": 26,
+      "lead_time_days": 30,
       "thickness_mm": 19,
       "finish": "Шпон ясеня"
     },
@@ -643,7 +643,7 @@
       "price_m2": 15987.0,
       "hex": "#ECEAE4",
       "weight_kg_m2": 14.5,
-      "lead_time_days": 26,
+      "lead_time_days": 30,
       "thickness_mm": 19,
       "finish": "Мат"
     },
@@ -654,29 +654,29 @@
       "price_m2": 18940.0,
       "hex": "#C5A27B",
       "weight_kg_m2": 14.5,
-      "lead_time_days": 26,
+      "lead_time_days": 30,
       "thickness_mm": 19,
       "finish": "Шпон ясеня"
     },
     {
-      "sku": "AKR-SBO-ZHA-MAT-98B4",
+      "sku": "AKR-SBO-ZHA-MAT-9541",
       "category": "Сборные Фасады (покраска с двух сторон)",
-      "name": "Жалюзи (рамка мин 60 мм (все модели) (Мат)",
+      "name": "Жалюзи (рамка мин 60 мм, все модели) (Мат)",
       "price_m2": 25594.0,
       "hex": "#ECEAE4",
       "weight_kg_m2": 14.5,
-      "lead_time_days": 26,
+      "lead_time_days": 30,
       "thickness_mm": 19,
       "finish": "Мат"
     },
     {
-      "sku": "AKR-SBO-ZHA-SHP-250E",
+      "sku": "AKR-SBO-ZHA-SHP-4720",
       "category": "Сборные Фасады (покраска с двух сторон)",
-      "name": "Жалюзи (рамка мин 60 мм (все модели) (Шпон ясеня)",
+      "name": "Жалюзи (рамка мин 60 мм, все модели) (Шпон ясеня)",
       "price_m2": 24696.0,
       "hex": "#C5A27B",
       "weight_kg_m2": 14.5,
-      "lead_time_days": 26,
+      "lead_time_days": 30,
       "thickness_mm": 19,
       "finish": "Шпон ясеня"
     },
@@ -687,7 +687,7 @@
       "price_m2": 15987.0,
       "hex": "#ECEAE4",
       "weight_kg_m2": 14.5,
-      "lead_time_days": 26,
+      "lead_time_days": 30,
       "thickness_mm": 19,
       "finish": "Мат"
     },
@@ -698,7 +698,7 @@
       "price_m2": 18940.0,
       "hex": "#C5A27B",
       "weight_kg_m2": 14.5,
-      "lead_time_days": 26,
+      "lead_time_days": 30,
       "thickness_mm": 19,
       "finish": "Шпон ясеня"
     },
@@ -709,7 +709,7 @@
       "price_m2": 15987.0,
       "hex": "#ECEAE4",
       "weight_kg_m2": 14.5,
-      "lead_time_days": 26,
+      "lead_time_days": 30,
       "thickness_mm": 19,
       "finish": "Мат"
     },
@@ -720,7 +720,7 @@
       "price_m2": 18940.0,
       "hex": "#C5A27B",
       "weight_kg_m2": 14.5,
-      "lead_time_days": 26,
+      "lead_time_days": 30,
       "thickness_mm": 19,
       "finish": "Шпон ясеня"
     },
@@ -730,8 +730,8 @@
       "name": "Рич (Мат)",
       "price_m2": 17877.0,
       "hex": "#ECEAE4",
-      "weight_kg_m2": 14.5,
-      "lead_time_days": 26,
+      "weight_kg_m2": 16.8,
+      "lead_time_days": 30,
       "thickness_mm": 22,
       "finish": "Мат"
     },
@@ -741,8 +741,8 @@
       "name": "Лугано (Мат)",
       "price_m2": 17877.0,
       "hex": "#ECEAE4",
-      "weight_kg_m2": 14.5,
-      "lead_time_days": 26,
+      "weight_kg_m2": 16.8,
+      "lead_time_days": 30,
       "thickness_mm": 22,
       "finish": "Мат"
     },
@@ -752,8 +752,8 @@
       "name": "Лугано (Шпон ясеня)",
       "price_m2": 20743.0,
       "hex": "#C5A27B",
-      "weight_kg_m2": 14.5,
-      "lead_time_days": 26,
+      "weight_kg_m2": 16.8,
+      "lead_time_days": 30,
       "thickness_mm": 22,
       "finish": "Шпон ясеня"
     },
@@ -763,8 +763,8 @@
       "name": "Белль (Мат)",
       "price_m2": 17877.0,
       "hex": "#ECEAE4",
-      "weight_kg_m2": 14.5,
-      "lead_time_days": 26,
+      "weight_kg_m2": 16.8,
+      "lead_time_days": 30,
       "thickness_mm": 22,
       "finish": "Мат"
     },
@@ -774,8 +774,8 @@
       "name": "Белль (Шпон ясеня)",
       "price_m2": 20743.0,
       "hex": "#C5A27B",
-      "weight_kg_m2": 14.5,
-      "lead_time_days": 26,
+      "weight_kg_m2": 16.8,
+      "lead_time_days": 30,
       "thickness_mm": 22,
       "finish": "Шпон ясеня"
     },
@@ -785,8 +785,8 @@
       "name": "Изабель (Мат)",
       "price_m2": 17877.0,
       "hex": "#ECEAE4",
-      "weight_kg_m2": 14.5,
-      "lead_time_days": 26,
+      "weight_kg_m2": 16.8,
+      "lead_time_days": 30,
       "thickness_mm": 22,
       "finish": "Мат"
     },
@@ -796,8 +796,8 @@
       "name": "Изабель (Шпон ясеня)",
       "price_m2": 20743.0,
       "hex": "#C5A27B",
-      "weight_kg_m2": 14.5,
-      "lead_time_days": 26,
+      "weight_kg_m2": 16.8,
+      "lead_time_days": 30,
       "thickness_mm": 22,
       "finish": "Шпон ясеня"
     },
@@ -807,8 +807,8 @@
       "name": "Ариэль (Мат)",
       "price_m2": 17877.0,
       "hex": "#ECEAE4",
-      "weight_kg_m2": 14.5,
-      "lead_time_days": 26,
+      "weight_kg_m2": 16.8,
+      "lead_time_days": 30,
       "thickness_mm": 22,
       "finish": "Мат"
     },
@@ -818,8 +818,8 @@
       "name": "Ариэль (Шпон ясеня)",
       "price_m2": 20743.0,
       "hex": "#C5A27B",
-      "weight_kg_m2": 14.5,
-      "lead_time_days": 26,
+      "weight_kg_m2": 16.8,
+      "lead_time_days": 30,
       "thickness_mm": 22,
       "finish": "Шпон ясеня"
     },
@@ -829,8 +829,8 @@
       "name": "Мадрид (Мат)",
       "price_m2": 17877.0,
       "hex": "#ECEAE4",
-      "weight_kg_m2": 14.5,
-      "lead_time_days": 26,
+      "weight_kg_m2": 16.8,
+      "lead_time_days": 30,
       "thickness_mm": 22,
       "finish": "Мат"
     },
@@ -840,8 +840,8 @@
       "name": "Мадрид (Шпон ясеня)",
       "price_m2": 20743.0,
       "hex": "#C5A27B",
-      "weight_kg_m2": 14.5,
-      "lead_time_days": 26,
+      "weight_kg_m2": 16.8,
+      "lead_time_days": 30,
       "thickness_mm": 22,
       "finish": "Шпон ясеня"
     },
@@ -851,8 +851,8 @@
       "name": "Вега (Мат)",
       "price_m2": 17877.0,
       "hex": "#ECEAE4",
-      "weight_kg_m2": 14.5,
-      "lead_time_days": 26,
+      "weight_kg_m2": 16.8,
+      "lead_time_days": 30,
       "thickness_mm": 22,
       "finish": "Мат"
     }
