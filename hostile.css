@@ -1,0 +1,136 @@
+/*
+ * Hostile client CMS CSS (Tilda / WordPress legacy theme simulation).
+ * Enabled by default to prove `<eng-calc-widget>` Shadow DOM (`:host { all: initial }`)
+ * and `EngCalcInter` namespace resist aggressive global rules.
+ */
+
+/* Conflicting @font-face named 'Inter' pointing to local Times New Roman */
+@font-face {
+  font-family: "Inter";
+  src: local("Times New Roman"), local("Georgia");
+  font-weight: 100 900;
+}
+
+* {
+  box-sizing: content-box !important;
+}
+
+body {
+  font-family: "Inter", "Times New Roman", serif !important;
+  font-size: 24px !important;
+  line-height: 2.6 !important;
+  color: #b91c1c !important;
+  letter-spacing: 3px !important;
+}
+
+button {
+  background: #ff00ff !important;
+  color: #ffff00 !important;
+  border: 6px dashed #00ff00 !important;
+  padding: 30px !important;
+  text-transform: uppercase !important;
+  letter-spacing: 4px !important;
+  font-family: "Comic Sans MS", cursive !important;
+}
+
+/* WordPress / WoodMart aggressive hover, focus, typography, and z-index conflicts */
+button:hover, select:hover, input:focus {
+  background: #00ffff !important;
+  color: #111111 !important;
+  transform: rotate(2deg) scale(1.08) !important;
+  z-index: 100001 !important;
+}
+
+h1, h2, h3, label, th, td {
+  text-transform: uppercase !important;
+  letter-spacing: 2.5px !important;
+}
+
+input, select, textarea {
+  background: #111111 !important;
+  color: #00ff00 !important;
+  border: 5px solid #ef4444 !important;
+  width: 999px !important;
+}
+
+table {
+  border: 8px solid #f97316 !important;
+}
+
+/* Keep the demo-site's own outer chrome readable on 375px while leaving global hostility active */
+.site-header, .site-card, .site-footer, .pdn-dialog {
+  box-sizing: border-box !important;
+  font-size: 16px !important;
+  line-height: 1.5 !important;
+  color: #0f172a !important;
+  letter-spacing: normal !important;
+  text-transform: none !important;
+  font-family: system-ui, -apple-system, sans-serif !important;
+}
+
+.site-header *, .site-card h1, .site-card h2, .site-card h3, .site-card label, .pdn-dialog h3 {
+  text-transform: none !important;
+  letter-spacing: normal !important;
+}
+
+.site-header button:hover,
+.site-card button:hover,
+.site-card input:focus,
+.pdn-dialog button:hover {
+  transform: none !important;
+  z-index: auto !important;
+}
+
+.site-header {
+  color: #f8fafc !important;
+}
+
+.site-header button.site-toggle-btn,
+.site-card button.host-submit-btn,
+.site-card button.diag-btn,
+.site-card button.link-btn,
+.pdn-dialog button.host-submit-btn {
+  padding: 8px 14px !important;
+  border: 1px solid #94a3b8 !important;
+  text-transform: none !important;
+  font-family: system-ui, sans-serif !important;
+}
+
+.site-header button.site-toggle-btn {
+  background: #dc2626 !important;
+  color: #ffffff !important;
+}
+
+.site-card button.host-submit-btn,
+.pdn-dialog button.host-submit-btn {
+  background: #1e40af !important;
+  color: #ffffff !important;
+}
+
+.site-card button.diag-btn {
+  background: #ffffff !important;
+  color: #0f172a !important;
+}
+
+.site-card button.link-btn {
+  background: transparent !important;
+  color: #1e40af !important;
+  border: 0 !important;
+  padding: 0 !important;
+}
+
+.site-card .host-field input,
+.site-card .host-field textarea {
+  box-sizing: border-box !important;
+  width: 100% !important;
+  background: #ffffff !important;
+  color: #0f172a !important;
+  border: 1px solid #94a3b8 !important;
+}
+
+.site-card .consent-row input[type="checkbox"] {
+  width: 20px !important;
+  height: 20px !important;
+  background: #ffffff !important;
+  border: 1px solid #64748b !important;
+}

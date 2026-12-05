@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Крашеные фасады МДФ на заказ — Акрил-Фасад Тест (Полигон №1)</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <!-- Hostile client CSS is ON by default to prove Shadow DOM + EngCalcInter isolation -->
+    <link id="hostile-css" rel="stylesheet" href="./hostile.css" />
+    <!-- 1-line widget embed (same-origin, zero Cloudflare / external CDN) -->
+    <script src="./assets/widget.iife.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="site-container header-inner">
+        <div class="brand-mark">
+          <span class="brand-dot" aria-hidden="true"></span>
+          <div>
+            <strong class="brand-name">Акрил-Фасад Тест (Полигон №1)</strong>
+            <span class="brand-tag">Тестовый сайт-полигон (Tilda / WordPress)</span>
+          </div>
+        </div>
+        <div class="header-actions">
+          <button
+            type="button"
+            id="toggle-hostile-css"
+            class="site-toggle-btn"
+            aria-pressed="true"
+          >
+            Враждебный CSS заказчика: ВКЛ
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="site-container site-main">
+      <!-- Product Hero & Specs -->
+      <section class="site-card hero-card" aria-labelledby="hero-title">
+        <div>
+          <span class="site-pill">Вертикаль №1 · Фасады МДФ (Единое Ядро v2.4)</span>
+          <h1 id="hero-title" class="site-h1">Мебельные фасады МДФ на заказ по вашим размерам</h1>
+          <p class="site-lead">
+            Интерактивный 2D-расчет с проверкой допусков станка, автоматической присадкой петель ∅35,
+            вырезом под витрину и мгновенным PDF-КП прямо в браузере.
+          </p>
+        </div>
+        <dl class="specs-grid">
+          <div class="spec-box">
+            <dt>Толщина плиты</dt>
+            <dd>19 / 22 мм МДФ</dd>
+          </div>
+          <div class="spec-box">
+            <dt>Габариты</dt>
+            <dd>165–800 × 165–2700 мм</dd>
+          </div>
+          <div class="spec-box">
+            <dt>Покрытия</dt>
+            <dd>Фасады Браво / Фасады с интегрированной ручкой / Фрезерованные фасады / Сборные Фасады (покраска с двух сторон)</dd>
+          </div>
+          <div class="spec-box">
+            <dt>Срок выпуска</dt>
+            <dd>от 26 рабочих дней</dd>
+          </div>
+        </dl>
+      </section>
+
+      <!-- 1-tag Web Component Embed -->
+      <section class="widget-section" aria-label="Инженерный 2D-калькулятор">
+        <eng-calc-widget
+          id="facade-calculator"
+          manifest-url="./assets/manifest.json"
+          assets-base-url="./assets/"
+          target-form-field="calc_spec"
+        ></eng-calc-widget>
+      </section>
+
+      <!-- External Host Lead Form (Tilda / WordPress CF7 imitation — outside Shadow DOM) -->
+      <section class="site-card" aria-labelledby="lead-form-title">
+        <h2 id="lead-form-title" class="site-h2">Отправить спецификацию на расчет технологу</h2>
+        <p class="site-muted">
+          Имитация штатной формы Tilda / WordPress CF7 (вне Shadow DOM). Виджет автоматически
+          синхронизирует JSON-спецификацию в скрытое поле <code>input[name="calc_spec"]</code>.
+          Прямые вызовы <code>api.telegram.org</code> в клиентском коде запрещены.
+        </p>
+
+        <form id="host-lead-form" class="host-form" method="post" action="#lead-preview">
+          <input type="hidden" id="calc-spec-hidden" name="calc_spec" value="" />
+
+          <div class="host-form-grid">
+            <div class="host-field">
+              <label for="lead-name">Ваше имя <span aria-hidden="true">*</span></label>
+              <input
+                id="lead-name"
+                name="client_name"
+                type="text"
+                autocomplete="name"
+                required
+                placeholder="Иван Петров"
+              />
+            </div>
+
+            <div class="host-field">
+              <label for="lead-phone">Телефон / Telegram <span aria-hidden="true">*</span></label>
+              <input
+                id="lead-phone"
+                name="client_phone"
+                type="tel"
+                autocomplete="tel"
+                inputmode="tel"
+                required
+                placeholder="+375 (29) 123-45-67"
+              />
+            </div>
+          </div>
+
+          <div class="host-field">
+            <label for="lead-comment">Комментарий к заказу (опционально)</label>
+            <textarea
+              id="lead-comment"
+              name="client_comment"
+              rows="2"
+              placeholder="Например: нужна доставка в Минск, фрезеровка по эскизу"
+            ></textarea>
+          </div>
+
+          <div class="consent-row">
+            <input id="lead-consent" name="pdn_consent" type="checkbox" required />
+            <label for="lead-consent">
+              Я согласен(на) на обработку и трансграничную передачу персональных данных в соответствии с
+              <button type="button" id="open-pdn-policy" class="link-btn">
+                Политикой обработки ПДн (Закон РБ № 99-З)
+              </button>
+            </label>
+          </div>
+
+          <button type="submit" id="host-submit-btn" class="host-submit-btn">
+            Отправить заявку с текущей спецификацией
+          </button>
+        </form>
+
+        <div id="lead-payload-preview" class="payload-preview" hidden aria-live="polite">
+          <h3>Реально отправляемый payload формы (без утечки токенов)</h3>
+          <pre id="lead-payload-json"></pre>
+        </div>
+      </section>
+
+      <!-- Typst Generated PDF Samples -->
+      <section class="site-card" aria-labelledby="samples-title">
+        <h2 id="samples-title" class="site-h2">Образцы PDF из Модуля 2 (Typst v0.15.1 + PyMuPDF QA)</h2>
+        <p class="site-muted">
+          Сгенерированы офлайн из того же самого <code>catalog_core.json</code> с пересчетом дилерских
+          скидок/наценок в целых копейках и локальными векторными QR-кодами.
+        </p>
+        <div class="samples-grid">
+          <a class="sample-card" href="./samples/datasheet_AKR-FAS-BRA-GLS-3338.pdf" target="_blank" rel="noopener">
+            <strong>Техлист SKU — AKR-FAS-BRA-GLS-3338</strong>
+            <span>Браво 16,19мм (Глянец) · одностраничный паспорт серии с допусками, присадкой и QR</span>
+          </a>
+          <a class="sample-card" href="./samples/datasheet_AKR-FAS-BRA-MAT-3564.pdf" target="_blank" rel="noopener">
+            <strong>Техлист SKU — AKR-FAS-BRA-MAT-3564</strong>
+            <span>Браво 16,19мм (Мат) · одностраничный паспорт серии с допусками, присадкой и QR</span>
+          </a>
+          <a class="sample-card" href="./samples/pricebook_dealer-minsk-by.pdf" target="_blank" rel="noopener">
+            <strong>Дилерский прайс — Дилер Минск (РБ, пересчёт в BYN) (BYN)</strong>
+            <span>Розничный каталог (скидка 10% + наценка 30%), оглавление, свотчи, QR</span>
+          </a>
+          <a class="sample-card" href="./samples/pricebook_dealer-opt-ru.pdf" target="_blank" rel="noopener">
+            <strong>Дилерский прайс — Оптовый партнёр (РФ, базовый опт) (RUB)</strong>
+            <span>Оптовый прайс-лист (скидка 0%), оглавление, свотчи, QR</span>
+          </a>
+          <a class="sample-card" href="./samples/pricebook_dealer-retail-ru.pdf" target="_blank" rel="noopener">
+            <strong>Дилерский прайс — Розничный салон (Москва, k=1.35) (RUB)</strong>
+            <span>Розничный каталог (скидка 0% + наценка 35%), оглавление, свотчи, QR</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- Collapsible Mobile QA Diagnostic Panel -->
+      <details class="site-card diag-panel" id="diag-panel">
+        <summary class="diag-summary">
+          Диагностическая панель (для живого теста iOS Safari / Telegram WKWebView / Android)
+        </summary>
+        <div class="diag-body">
+          <div class="diag-grid">
+            <div class="diag-item">
+              <span class="diag-label">Статус lazy pdfmake:</span>
+              <strong id="diag-pdf-status">idle</strong>
+            </div>
+            <div class="diag-item">
+              <span class="diag-label">Время генерации PDF:</span>
+              <strong id="diag-pdf-gen">—</strong>
+            </div>
+            <div class="diag-item">
+              <span class="diag-label">Режим скачивания PDF:</span>
+              <strong id="diag-delivery-mode">—</strong>
+            </div>
+            <div class="diag-item">
+              <span class="diag-label">Офлайн fallback:</span>
+              <strong id="diag-fallback">Нет (онлайн)</strong>
+            </div>
+          </div>
+
+          <div class="diag-assets">
+            <strong>Загруженные ассеты (PerformanceResourceTiming):</strong>
+            <ul id="diag-assets-list"></ul>
+          </div>
+
+          <div class="diag-actions">
+            <button type="button" id="diag-refresh-btn" class="diag-btn">
+              Обновить метрики ассетов
+            </button>
+            <button type="button" id="diag-sim-500-btn" class="diag-btn diag-btn-warn">
+              Симулировать сбой сети (HTTP 500 → localStorage last-good)
+            </button>
+          </div>
+        </div>
+      </details>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-container">
+        <span>Акрил-Фасад Тест (Полигон №1) · Полигон проверки v2.4 (Single-Origin, Zero Cloudflare, Zero CDN)</span>
+      </div>
+    </footer>
+
+    <!-- Native <dialog> for Belarus Law 99-З Privacy Policy -->
+    <dialog id="pdn-dialog" class="pdn-dialog">
+      <h3>Политика обработки персональных данных (Закон РБ № 99-З)</h3>
+      <p>
+        Расчет стоимости и генерация PDF-КП выполняются локально в браузере пользователя.
+        Персональные данные (имя, телефон) передаются исключительно в штатную форму заказчика
+        после вашего явного согласия (чекбокс).
+      </p>
+      <p>
+        При использовании внешних облачных форм (Tilda) или мессенджеров (Telegram) осуществляется
+        трансграничная передача данных в соответствии со ст. 9 Закона Республики Беларусь № 99-З.
+      </p>
+      <button type="button" id="close-pdn-dialog" class="host-submit-btn">Закрыть</button>
+    </dialog>
+
+    <script src="./demo.js" defer></script>
+  </body>
+</html>

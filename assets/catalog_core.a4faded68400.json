@@ -1,0 +1,954 @@
+{
+  "meta": {
+    "schema_version": "2.4",
+    "company": "Акрил-Фасад Тест (Полигон №1)",
+    "vertical": "furniture_facade",
+    "currency_base": "RUB",
+    "exchange_rates": {
+      "RUB": 1.0,
+      "BYN": 0.0337,
+      "EUR": 0.01,
+      "USD": 0.011
+    },
+    "rates_source": "offline_fixed",
+    "rates_fetched_at": "2026-03-26T10:00:00+03:00",
+    "updated_at": "2026-12-05T20:19:49+03:00",
+    "branding": {
+      "accent_color": "#0F766E",
+      "accent_text_color": "#FFFFFF",
+      "surface_color": "#F4F8F7",
+      "logo_svg_data_uri": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20124%2036%22%20width%3D%22124%22%20height%3D%2236%22%3E%3Crect%20x%3D%221%22%20y%3D%221%22%20width%3D%2234%22%20height%3D%2234%22%20rx%3D%226%22%20fill%3D%22%230F766E%22%2F%3E%3Crect%20x%3D%227%22%20y%3D%227%22%20width%3D%2222%22%20height%3D%2222%22%20rx%3D%222%22%20fill%3D%22none%22%20stroke%3D%22%23FFFFFF%22%20stroke-width%3D%222.2%22%2F%3E%3Crect%20x%3D%2212%22%20y%3D%2212%22%20width%3D%2212%22%20height%3D%2212%22%20rx%3D%221%22%20fill%3D%22%2399F6E4%22%20opacity%3D%220.9%22%2F%3E%3Ctext%20x%3D%2244%22%20y%3D%2224%22%20font-family%3D%22EngCalcInter%22%20font-size%3D%2217%22%20font-weight%3D%22700%22%20fill%3D%22%230F172A%22%3EAF%C2%B7TEST%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "disclaimer": "Тестовый расчет (Полигон №1) по открытой прайсовой сетке. Не является публичной офертой.",
+      "phone": "+7 (495) 000-01-26",
+      "website": "akril-test.demo",
+      "manager_note": "Срок изготовления: от 26 раб. дн. (сборные фасады — от 30 раб. дн.). На фасады высотой от 2000 мм рекомендуется натяжитель."
+    }
+  },
+  "rounding": {
+    "minor_unit_scale": 100,
+    "mode": "half_up",
+    "step_minor_units": 1,
+    "apply_at": "line_item"
+  },
+  "rules": {
+    "min_area_m2": 0.0,
+    "width_mm": {
+      "min": 165,
+      "max": 800,
+      "step": 1
+    },
+    "height_mm": {
+      "min": 165,
+      "max": 2700,
+      "step": 1
+    },
+    "oversize_height_mm": 2000,
+    "oversize_surcharge_pct": 0.0,
+    "surcharge_order": "before_dealer_discount",
+    "volume_discounts": [],
+    "min_order_total": 1600.0,
+    "small_order_threshold_m2": null,
+    "small_order_surcharge": 0.0
+  },
+  "geometry": {
+    "facade_cutout": {
+      "type": "showcase_window",
+      "min_frame_stile_mm": 67,
+      "min_facade_width_for_cutout_mm": 250,
+      "min_facade_height_for_cutout_mm": 300,
+      "corner_radius_mm": 4,
+      "option_id": "showcase_cutout"
+    },
+    "hinge_cups": {
+      "edge_inset_mm": 22,
+      "top_bottom_offset_mm": 100,
+      "cup_diameter_mm": 35,
+      "option_id": "hinge_cup",
+      "count_by_height_mm": [
+        {
+          "max_height_mm": 900,
+          "count": 2
+        },
+        {
+          "max_height_mm": 1600,
+          "count": 3
+        },
+        {
+          "max_height_mm": 2100,
+          "count": 4
+        },
+        {
+          "max_height_mm": 2700,
+          "count": 5
+        }
+      ]
+    },
+    "fefco_dieline_params": null
+  },
+  "materials": [
+    {
+      "sku": "AKR-FAS-BRA-MAT-3564",
+      "category": "Фасады Браво",
+      "name": "Браво 16,19мм (Мат)",
+      "price_m2": 10364.0,
+      "hex": "#ECEAE4",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 26,
+      "thickness_mm": 19,
+      "finish": "Мат"
+    },
+    {
+      "sku": "AKR-FAS-BRA-GLS-3338",
+      "category": "Фасады Браво",
+      "name": "Браво 16,19мм (Глянец)",
+      "price_m2": 11797.0,
+      "hex": "#F4F7FA",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 26,
+      "thickness_mm": 19,
+      "finish": "Глянец"
+    },
+    {
+      "sku": "AKR-FAS-BRA-PRL-9935",
+      "category": "Фасады Браво",
+      "name": "Браво 16,19мм (Перламутр мат)",
+      "price_m2": 12285.0,
+      "hex": "#DDD6CE",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 26,
+      "thickness_mm": 19,
+      "finish": "Перламутр мат"
+    },
+    {
+      "sku": "AKR-FAS-INT-MAT-A3BB",
+      "category": "Фасады с интегрированной ручкой",
+      "name": "Интегра №1, №2, №4, №5. (Мат)",
+      "price_m2": 12152.0,
+      "hex": "#ECEAE4",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 26,
+      "thickness_mm": 19,
+      "finish": "Мат"
+    },
+    {
+      "sku": "AKR-FAS-INT-GLS-CADB",
+      "category": "Фасады с интегрированной ручкой",
+      "name": "Интегра №1, №2, №4, №5. (Глянец)",
+      "price_m2": 14301.0,
+      "hex": "#F4F7FA",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 26,
+      "thickness_mm": 19,
+      "finish": "Глянец"
+    },
+    {
+      "sku": "AKR-FAS-INT-PRL-E8B7",
+      "category": "Фасады с интегрированной ручкой",
+      "name": "Интегра №1, №2, №4, №5. (Перламутр мат)",
+      "price_m2": 14569.0,
+      "hex": "#DDD6CE",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 26,
+      "thickness_mm": 19,
+      "finish": "Перламутр мат"
+    },
+    {
+      "sku": "AKR-FAS-INT-MAT-90BD",
+      "category": "Фасады с интегрированной ручкой",
+      "name": "Интегра эмаль/ручка шпон, 22мм* (Мат)",
+      "price_m2": 16380.0,
+      "hex": "#ECEAE4",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 26,
+      "thickness_mm": 22,
+      "finish": "Мат"
+    },
+    {
+      "sku": "AKR-FAS-INT-GLS-2610",
+      "category": "Фасады с интегрированной ручкой",
+      "name": "Интегра эмаль/ручка шпон, 22мм* (Глянец)",
+      "price_m2": 17325.0,
+      "hex": "#F4F7FA",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 26,
+      "thickness_mm": 22,
+      "finish": "Глянец"
+    },
+    {
+      "sku": "AKR-FAS-INT-PRL-6F94",
+      "category": "Фасады с интегрированной ручкой",
+      "name": "Интегра эмаль/ручка шпон, 22мм* (Перламутр мат)",
+      "price_m2": 18018.0,
+      "hex": "#DDD6CE",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 26,
+      "thickness_mm": 22,
+      "finish": "Перламутр мат"
+    },
+    {
+      "sku": "AKR-FRE-KAT-MAT-6DC8",
+      "category": "Фрезерованные фасады",
+      "name": "Категория 1 (Мат)",
+      "price_m2": 13577.0,
+      "hex": "#ECEAE4",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 26,
+      "thickness_mm": 19,
+      "finish": "Мат"
+    },
+    {
+      "sku": "AKR-FRE-KAT-GLS-A16B",
+      "category": "Фрезерованные фасады",
+      "name": "Категория 1 (Глянец)",
+      "price_m2": 15987.0,
+      "hex": "#F4F7FA",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 26,
+      "thickness_mm": 19,
+      "finish": "Глянец"
+    },
+    {
+      "sku": "AKR-FRE-KAT-PRL-1616",
+      "category": "Фрезерованные фасады",
+      "name": "Категория 1 (Перламутр мат)",
+      "price_m2": 16286.0,
+      "hex": "#DDD6CE",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 26,
+      "thickness_mm": 19,
+      "finish": "Перламутр мат"
+    },
+    {
+      "sku": "AKR-FRE-KAT-MAT-7FEB",
+      "category": "Фрезерованные фасады",
+      "name": "Категория 2 (Мат)",
+      "price_m2": 15057.0,
+      "hex": "#ECEAE4",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 26,
+      "thickness_mm": 22,
+      "finish": "Мат"
+    },
+    {
+      "sku": "AKR-FRE-KAT-GLS-26D4",
+      "category": "Фрезерованные фасады",
+      "name": "Категория 2 (Глянец)",
+      "price_m2": 17467.0,
+      "hex": "#F4F7FA",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 26,
+      "thickness_mm": 22,
+      "finish": "Глянец"
+    },
+    {
+      "sku": "AKR-FRE-KAT-PRL-F406",
+      "category": "Фрезерованные фасады",
+      "name": "Категория 2 (Перламутр мат)",
+      "price_m2": 18066.0,
+      "hex": "#DDD6CE",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 26,
+      "thickness_mm": 22,
+      "finish": "Перламутр мат"
+    },
+    {
+      "sku": "AKR-FRE-KAT-MAT-3A3A",
+      "category": "Фрезерованные фасады",
+      "name": "Категория 3 (Мат)",
+      "price_m2": 15829.0,
+      "hex": "#ECEAE4",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 26,
+      "thickness_mm": 19,
+      "finish": "Мат"
+    },
+    {
+      "sku": "AKR-FRE-KAT-PRL-89C5",
+      "category": "Фрезерованные фасады",
+      "name": "Категория 3 (Перламутр мат)",
+      "price_m2": 17483.0,
+      "hex": "#DDD6CE",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 26,
+      "thickness_mm": 19,
+      "finish": "Перламутр мат"
+    },
+    {
+      "sku": "AKR-FRE-KAT-MAT-1EDE",
+      "category": "Фрезерованные фасады",
+      "name": "Категория 4 (Мат)",
+      "price_m2": 16538.0,
+      "hex": "#ECEAE4",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 26,
+      "thickness_mm": 22,
+      "finish": "Мат"
+    },
+    {
+      "sku": "AKR-FRE-KAT-GLS-A01D",
+      "category": "Фрезерованные фасады",
+      "name": "Категория 4 (Глянец)",
+      "price_m2": 17562.0,
+      "hex": "#F4F7FA",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 26,
+      "thickness_mm": 22,
+      "finish": "Глянец"
+    },
+    {
+      "sku": "AKR-FRE-KAT-PRL-3572",
+      "category": "Фрезерованные фасады",
+      "name": "Категория 4 (Перламутр мат)",
+      "price_m2": 17483.0,
+      "hex": "#DDD6CE",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 26,
+      "thickness_mm": 22,
+      "finish": "Перламутр мат"
+    },
+    {
+      "sku": "AKR-FRE-KAT-MAT-C908",
+      "category": "Фрезерованные фасады",
+      "name": "Категория 5 (Мат)",
+      "price_m2": 19050.0,
+      "hex": "#ECEAE4",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 26,
+      "thickness_mm": 19,
+      "finish": "Мат"
+    },
+    {
+      "sku": "AKR-FRE-KAT-GLS-4107",
+      "category": "Фрезерованные фасады",
+      "name": "Категория 5 (Глянец)",
+      "price_m2": 23807.0,
+      "hex": "#F4F7FA",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 26,
+      "thickness_mm": 19,
+      "finish": "Глянец"
+    },
+    {
+      "sku": "AKR-FRE-KAT-PRL-AB5B",
+      "category": "Фрезерованные фасады",
+      "name": "Категория 5 (Перламутр мат)",
+      "price_m2": 22208.0,
+      "hex": "#DDD6CE",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 26,
+      "thickness_mm": 19,
+      "finish": "Перламутр мат"
+    },
+    {
+      "sku": "AKR-SBO-AVORIO-MAT",
+      "category": "Сборные Фасады (покраска с двух сторон)",
+      "name": "Аворио (Мат)",
+      "price_m2": 15987.0,
+      "hex": "#ECEAE4",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 26,
+      "thickness_mm": 19,
+      "finish": "Мат"
+    },
+    {
+      "sku": "AKR-SBO-AVORIO-SHP",
+      "category": "Сборные Фасады (покраска с двух сторон)",
+      "name": "Аворио (Шпон ясеня)",
+      "price_m2": 18940.0,
+      "hex": "#C5A27B",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 26,
+      "thickness_mm": 19,
+      "finish": "Шпон ясеня"
+    },
+    {
+      "sku": "AKR-SBO-ARIZONA-MAT",
+      "category": "Сборные Фасады (покраска с двух сторон)",
+      "name": "Аризона (Мат)",
+      "price_m2": 15987.0,
+      "hex": "#ECEAE4",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 26,
+      "thickness_mm": 19,
+      "finish": "Мат"
+    },
+    {
+      "sku": "AKR-SBO-ARIZONA-SHP",
+      "category": "Сборные Фасады (покраска с двух сторон)",
+      "name": "Аризона (Шпон ясеня)",
+      "price_m2": 18940.0,
+      "hex": "#C5A27B",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 26,
+      "thickness_mm": 19,
+      "finish": "Шпон ясеня"
+    },
+    {
+      "sku": "AKR-SBO-ASTORIYA-MAT",
+      "category": "Сборные Фасады (покраска с двух сторон)",
+      "name": "Астория (Мат)",
+      "price_m2": 15987.0,
+      "hex": "#ECEAE4",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 26,
+      "thickness_mm": 19,
+      "finish": "Мат"
+    },
+    {
+      "sku": "AKR-SBO-ASTORIYA-SHP",
+      "category": "Сборные Фасады (покраска с двух сторон)",
+      "name": "Астория (Шпон ясеня)",
+      "price_m2": 18940.0,
+      "hex": "#C5A27B",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 26,
+      "thickness_mm": 19,
+      "finish": "Шпон ясеня"
+    },
+    {
+      "sku": "AKR-SBO-BAS-MAT-7551",
+      "category": "Сборные Фасады (покраска с двух сторон)",
+      "name": "Баско (не делаем с импостом) (Мат)",
+      "price_m2": 17877.0,
+      "hex": "#ECEAE4",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 26,
+      "thickness_mm": 22,
+      "finish": "Мат"
+    },
+    {
+      "sku": "AKR-SBO-BYANKA-MAT",
+      "category": "Сборные Фасады (покраска с двух сторон)",
+      "name": "Бьянка (Мат)",
+      "price_m2": 19609.0,
+      "hex": "#ECEAE4",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 26,
+      "thickness_mm": 19,
+      "finish": "Мат"
+    },
+    {
+      "sku": "AKR-SBO-BYANKA-SHP",
+      "category": "Сборные Фасады (покраска с двух сторон)",
+      "name": "Бьянка (Шпон ясеня)",
+      "price_m2": 21074.0,
+      "hex": "#C5A27B",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 26,
+      "thickness_mm": 19,
+      "finish": "Шпон ясеня"
+    },
+    {
+      "sku": "AKR-SBO-VERONA-MAT",
+      "category": "Сборные Фасады (покраска с двух сторон)",
+      "name": "Верона (Мат)",
+      "price_m2": 15987.0,
+      "hex": "#ECEAE4",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 26,
+      "thickness_mm": 19,
+      "finish": "Мат"
+    },
+    {
+      "sku": "AKR-SBO-VERONA-SHP",
+      "category": "Сборные Фасады (покраска с двух сторон)",
+      "name": "Верона (Шпон ясеня)",
+      "price_m2": 18940.0,
+      "hex": "#C5A27B",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 26,
+      "thickness_mm": 19,
+      "finish": "Шпон ясеня"
+    },
+    {
+      "sku": "AKR-SBO-MARSEL-MAT",
+      "category": "Сборные Фасады (покраска с двух сторон)",
+      "name": "Марсель (Мат)",
+      "price_m2": 15987.0,
+      "hex": "#ECEAE4",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 26,
+      "thickness_mm": 19,
+      "finish": "Мат"
+    },
+    {
+      "sku": "AKR-SBO-MARSEL-SHP",
+      "category": "Сборные Фасады (покраска с двух сторон)",
+      "name": "Марсель (Шпон ясеня)",
+      "price_m2": 18940.0,
+      "hex": "#C5A27B",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 26,
+      "thickness_mm": 19,
+      "finish": "Шпон ясеня"
+    },
+    {
+      "sku": "AKR-SBO-MYUNKHEN-MAT",
+      "category": "Сборные Фасады (покраска с двух сторон)",
+      "name": "Мюнхен (Мат)",
+      "price_m2": 15987.0,
+      "hex": "#ECEAE4",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 26,
+      "thickness_mm": 19,
+      "finish": "Мат"
+    },
+    {
+      "sku": "AKR-SBO-MYUNKHEN-SHP",
+      "category": "Сборные Фасады (покраска с двух сторон)",
+      "name": "Мюнхен (Шпон ясеня)",
+      "price_m2": 18940.0,
+      "hex": "#C5A27B",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 26,
+      "thickness_mm": 19,
+      "finish": "Шпон ясеня"
+    },
+    {
+      "sku": "AKR-SBO-NEAPOL-MAT",
+      "category": "Сборные Фасады (покраска с двух сторон)",
+      "name": "Неаполь (Мат)",
+      "price_m2": 15987.0,
+      "hex": "#ECEAE4",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 26,
+      "thickness_mm": 19,
+      "finish": "Мат"
+    },
+    {
+      "sku": "AKR-SBO-NEAPOL-SHP",
+      "category": "Сборные Фасады (покраска с двух сторон)",
+      "name": "Неаполь (Шпон ясеня)",
+      "price_m2": 18940.0,
+      "hex": "#C5A27B",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 26,
+      "thickness_mm": 19,
+      "finish": "Шпон ясеня"
+    },
+    {
+      "sku": "AKR-SBO-PALERMO-MAT",
+      "category": "Сборные Фасады (покраска с двух сторон)",
+      "name": "Палермо (Мат)",
+      "price_m2": 15987.0,
+      "hex": "#ECEAE4",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 26,
+      "thickness_mm": 19,
+      "finish": "Мат"
+    },
+    {
+      "sku": "AKR-SBO-PALERMO-SHP",
+      "category": "Сборные Фасады (покраска с двух сторон)",
+      "name": "Палермо (Шпон ясеня)",
+      "price_m2": 18940.0,
+      "hex": "#C5A27B",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 26,
+      "thickness_mm": 19,
+      "finish": "Шпон ясеня"
+    },
+    {
+      "sku": "AKR-SBO-POR-MAT-66BD",
+      "category": "Сборные Фасады (покраска с двух сторон)",
+      "name": "Порта (45град, 90град) Возможен вылет/без (Мат)",
+      "price_m2": 15987.0,
+      "hex": "#ECEAE4",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 26,
+      "thickness_mm": 19,
+      "finish": "Мат"
+    },
+    {
+      "sku": "AKR-SBO-POR-SHP-BD50",
+      "category": "Сборные Фасады (покраска с двух сторон)",
+      "name": "Порта (45град, 90град) Возможен вылет/без (Шпон ясеня)",
+      "price_m2": 18940.0,
+      "hex": "#C5A27B",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 26,
+      "thickness_mm": 19,
+      "finish": "Шпон ясеня"
+    },
+    {
+      "sku": "AKR-SBO-RIMINI-MAT",
+      "category": "Сборные Фасады (покраска с двух сторон)",
+      "name": "Римини (Мат)",
+      "price_m2": 15987.0,
+      "hex": "#ECEAE4",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 26,
+      "thickness_mm": 19,
+      "finish": "Мат"
+    },
+    {
+      "sku": "AKR-SBO-RIMINI-SHP",
+      "category": "Сборные Фасады (покраска с двух сторон)",
+      "name": "Римини (Шпон ясеня)",
+      "price_m2": 18940.0,
+      "hex": "#C5A27B",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 26,
+      "thickness_mm": 19,
+      "finish": "Шпон ясеня"
+    },
+    {
+      "sku": "AKR-SBO-KVADRO-MAT",
+      "category": "Сборные Фасады (покраска с двух сторон)",
+      "name": "Квадро (Мат)",
+      "price_m2": 15987.0,
+      "hex": "#ECEAE4",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 26,
+      "thickness_mm": 19,
+      "finish": "Мат"
+    },
+    {
+      "sku": "AKR-SBO-KVADRO-SHP",
+      "category": "Сборные Фасады (покраска с двух сторон)",
+      "name": "Квадро (Шпон ясеня)",
+      "price_m2": 18940.0,
+      "hex": "#C5A27B",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 26,
+      "thickness_mm": 19,
+      "finish": "Шпон ясеня"
+    },
+    {
+      "sku": "AKR-SBO-SKALLI-MAT",
+      "category": "Сборные Фасады (покраска с двух сторон)",
+      "name": "Скалли (Мат)",
+      "price_m2": 15987.0,
+      "hex": "#ECEAE4",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 26,
+      "thickness_mm": 19,
+      "finish": "Мат"
+    },
+    {
+      "sku": "AKR-SBO-SKALLI-SHP",
+      "category": "Сборные Фасады (покраска с двух сторон)",
+      "name": "Скалли (Шпон ясеня)",
+      "price_m2": 18940.0,
+      "hex": "#C5A27B",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 26,
+      "thickness_mm": 19,
+      "finish": "Шпон ясеня"
+    },
+    {
+      "sku": "AKR-SBO-SORENTO-MAT",
+      "category": "Сборные Фасады (покраска с двух сторон)",
+      "name": "Соренто (Мат)",
+      "price_m2": 15987.0,
+      "hex": "#ECEAE4",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 26,
+      "thickness_mm": 19,
+      "finish": "Мат"
+    },
+    {
+      "sku": "AKR-SBO-SORENTO-SHP",
+      "category": "Сборные Фасады (покраска с двух сторон)",
+      "name": "Соренто (Шпон ясеня)",
+      "price_m2": 18940.0,
+      "hex": "#C5A27B",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 26,
+      "thickness_mm": 19,
+      "finish": "Шпон ясеня"
+    },
+    {
+      "sku": "AKR-SBO-ZHA-MAT-98B4",
+      "category": "Сборные Фасады (покраска с двух сторон)",
+      "name": "Жалюзи (рамка мин 60 мм (все модели) (Мат)",
+      "price_m2": 25594.0,
+      "hex": "#ECEAE4",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 26,
+      "thickness_mm": 19,
+      "finish": "Мат"
+    },
+    {
+      "sku": "AKR-SBO-ZHA-SHP-250E",
+      "category": "Сборные Фасады (покраска с двух сторон)",
+      "name": "Жалюзи (рамка мин 60 мм (все модели) (Шпон ясеня)",
+      "price_m2": 24696.0,
+      "hex": "#C5A27B",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 26,
+      "thickness_mm": 19,
+      "finish": "Шпон ясеня"
+    },
+    {
+      "sku": "AKR-SBO-ELINOR-MAT",
+      "category": "Сборные Фасады (покраска с двух сторон)",
+      "name": "Элинор (Мат)",
+      "price_m2": 15987.0,
+      "hex": "#ECEAE4",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 26,
+      "thickness_mm": 19,
+      "finish": "Мат"
+    },
+    {
+      "sku": "AKR-SBO-ELINOR-SHP",
+      "category": "Сборные Фасады (покраска с двух сторон)",
+      "name": "Элинор (Шпон ясеня)",
+      "price_m2": 18940.0,
+      "hex": "#C5A27B",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 26,
+      "thickness_mm": 19,
+      "finish": "Шпон ясеня"
+    },
+    {
+      "sku": "AKR-SBO-SHARLOTA-MAT",
+      "category": "Сборные Фасады (покраска с двух сторон)",
+      "name": "Шарлота (Мат)",
+      "price_m2": 15987.0,
+      "hex": "#ECEAE4",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 26,
+      "thickness_mm": 19,
+      "finish": "Мат"
+    },
+    {
+      "sku": "AKR-SBO-SHARLOTA-SHP",
+      "category": "Сборные Фасады (покраска с двух сторон)",
+      "name": "Шарлота (Шпон ясеня)",
+      "price_m2": 18940.0,
+      "hex": "#C5A27B",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 26,
+      "thickness_mm": 19,
+      "finish": "Шпон ясеня"
+    },
+    {
+      "sku": "AKR-SBO-RICH-MAT",
+      "category": "Сборные Фасады (покраска с двух сторон)",
+      "name": "Рич (Мат)",
+      "price_m2": 17877.0,
+      "hex": "#ECEAE4",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 26,
+      "thickness_mm": 22,
+      "finish": "Мат"
+    },
+    {
+      "sku": "AKR-SBO-LUGANO-MAT",
+      "category": "Сборные Фасады (покраска с двух сторон)",
+      "name": "Лугано (Мат)",
+      "price_m2": 17877.0,
+      "hex": "#ECEAE4",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 26,
+      "thickness_mm": 22,
+      "finish": "Мат"
+    },
+    {
+      "sku": "AKR-SBO-LUGANO-SHP",
+      "category": "Сборные Фасады (покраска с двух сторон)",
+      "name": "Лугано (Шпон ясеня)",
+      "price_m2": 20743.0,
+      "hex": "#C5A27B",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 26,
+      "thickness_mm": 22,
+      "finish": "Шпон ясеня"
+    },
+    {
+      "sku": "AKR-SBO-BELL-MAT",
+      "category": "Сборные Фасады (покраска с двух сторон)",
+      "name": "Белль (Мат)",
+      "price_m2": 17877.0,
+      "hex": "#ECEAE4",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 26,
+      "thickness_mm": 22,
+      "finish": "Мат"
+    },
+    {
+      "sku": "AKR-SBO-BELL-SHP",
+      "category": "Сборные Фасады (покраска с двух сторон)",
+      "name": "Белль (Шпон ясеня)",
+      "price_m2": 20743.0,
+      "hex": "#C5A27B",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 26,
+      "thickness_mm": 22,
+      "finish": "Шпон ясеня"
+    },
+    {
+      "sku": "AKR-SBO-IZABEL-MAT",
+      "category": "Сборные Фасады (покраска с двух сторон)",
+      "name": "Изабель (Мат)",
+      "price_m2": 17877.0,
+      "hex": "#ECEAE4",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 26,
+      "thickness_mm": 22,
+      "finish": "Мат"
+    },
+    {
+      "sku": "AKR-SBO-IZABEL-SHP",
+      "category": "Сборные Фасады (покраска с двух сторон)",
+      "name": "Изабель (Шпон ясеня)",
+      "price_m2": 20743.0,
+      "hex": "#C5A27B",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 26,
+      "thickness_mm": 22,
+      "finish": "Шпон ясеня"
+    },
+    {
+      "sku": "AKR-SBO-ARIEL-MAT",
+      "category": "Сборные Фасады (покраска с двух сторон)",
+      "name": "Ариэль (Мат)",
+      "price_m2": 17877.0,
+      "hex": "#ECEAE4",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 26,
+      "thickness_mm": 22,
+      "finish": "Мат"
+    },
+    {
+      "sku": "AKR-SBO-ARIEL-SHP",
+      "category": "Сборные Фасады (покраска с двух сторон)",
+      "name": "Ариэль (Шпон ясеня)",
+      "price_m2": 20743.0,
+      "hex": "#C5A27B",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 26,
+      "thickness_mm": 22,
+      "finish": "Шпон ясеня"
+    },
+    {
+      "sku": "AKR-SBO-MADRID-MAT",
+      "category": "Сборные Фасады (покраска с двух сторон)",
+      "name": "Мадрид (Мат)",
+      "price_m2": 17877.0,
+      "hex": "#ECEAE4",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 26,
+      "thickness_mm": 22,
+      "finish": "Мат"
+    },
+    {
+      "sku": "AKR-SBO-MADRID-SHP",
+      "category": "Сборные Фасады (покраска с двух сторон)",
+      "name": "Мадрид (Шпон ясеня)",
+      "price_m2": 20743.0,
+      "hex": "#C5A27B",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 26,
+      "thickness_mm": 22,
+      "finish": "Шпон ясеня"
+    },
+    {
+      "sku": "AKR-SBO-VEGA-MAT",
+      "category": "Сборные Фасады (покраска с двух сторон)",
+      "name": "Вега (Мат)",
+      "price_m2": 17877.0,
+      "hex": "#ECEAE4",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 26,
+      "thickness_mm": 22,
+      "finish": "Мат"
+    }
+  ],
+  "options": [
+    {
+      "id": "hinge_cup",
+      "name": "Присадка под петлю ∅35",
+      "unit": "pcs",
+      "price": 79.0
+    },
+    {
+      "id": "showcase_cutout",
+      "name": "Витрина с выборкой и штапиками",
+      "unit": "item",
+      "price": 1024.0
+    },
+    {
+      "id": "patina_base",
+      "name": "Патина базовая",
+      "unit": "m2",
+      "price": 2835.0
+    },
+    {
+      "id": "patina_ral",
+      "name": "Патина по RAL / NCS / CS",
+      "unit": "m2",
+      "price": 3229.0
+    },
+    {
+      "id": "integrated_handle",
+      "name": "Интегрированная ручка к модели",
+      "unit": "m2",
+      "price": 2205.0
+    },
+    {
+      "id": "two_colors",
+      "name": "Покраска в 2 цвета",
+      "unit": "pct_material",
+      "price": 25.0
+    },
+    {
+      "id": "back_edge_paint",
+      "name": "Покраска с заходом на тыльную сторону 100 мм",
+      "unit": "pct_material",
+      "price": 20.0
+    },
+    {
+      "id": "high_durability_lacquer",
+      "name": "Лак высокой прочности",
+      "unit": "pct_material",
+      "price": 20.0
+    },
+    {
+      "id": "brass_molding",
+      "name": "Молдинг латунь 10 мм (по периметру)",
+      "unit": "lm_perimeter",
+      "price": 2993.0
+    },
+    {
+      "id": "tensioner",
+      "name": "Натяжитель с установкой (от 2000 мм)",
+      "unit": "item",
+      "price": 4883.0
+    }
+  ],
+  "dealers": [
+    {
+      "id": "dealer-retail-ru",
+      "name": "Розничный салон (Москва, k=1.35)",
+      "currency": "RUB",
+      "price_mode": "retail_markup",
+      "discount_pct": 0.0,
+      "markup_pct": 35.0,
+      "logo_path": null,
+      "contact": "Москва, тестовый шоурум · +7 (495) 000-01-26"
+    },
+    {
+      "id": "dealer-opt-ru",
+      "name": "Оптовый партнёр (РФ, базовый опт)",
+      "currency": "RUB",
+      "price_mode": "wholesale_discount",
+      "discount_pct": 0.0,
+      "markup_pct": 0.0,
+      "logo_path": null,
+      "contact": "РФ, отдел оптовых продаж (тест) · +7 (495) 000-01-26"
+    },
+    {
+      "id": "dealer-minsk-by",
+      "name": "Дилер Минск (РБ, пересчёт в BYN)",
+      "currency": "BYN",
+      "price_mode": "retail_markup",
+      "discount_pct": 10.0,
+      "markup_pct": 30.0,
+      "logo_path": null,
+      "contact": "Минск, тестовый салон · +375 (29) 000-01-26"
+    }
+  ]
+}
