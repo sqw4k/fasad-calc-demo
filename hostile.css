@@ -1,6 +1,6 @@
 /*
  * Hostile client CMS CSS (Tilda / WordPress legacy theme simulation).
- * Enabled by default to prove `<eng-calc-widget>` Shadow DOM (`:host { all: initial }`)
+ * Enabled by default in QA mode to prove `<eng-calc-widget>` Shadow DOM (`:host { all: initial }`)
  * and `EngCalcInter` namespace resist aggressive global rules.
  */
 
@@ -58,19 +58,39 @@ table {
 }
 
 /* Keep the demo-site's own outer chrome readable on 375px while leaving global hostility active */
-.site-header, .site-card, .site-footer, .pdn-dialog {
+.site-header, .page-intro, .specs-grid, .site-card, .site-footer, .pdn-dialog {
   box-sizing: border-box !important;
   font-size: 16px !important;
   line-height: 1.5 !important;
-  color: #0f172a !important;
+  color: #171c1b !important;
   letter-spacing: normal !important;
   text-transform: none !important;
   font-family: system-ui, -apple-system, sans-serif !important;
 }
 
-.site-header *, .site-card h1, .site-card h2, .site-card h3, .site-card label, .pdn-dialog h3 {
+.site-header {
+  background: #ffffff !important;
+  color: #171c1b !important;
+}
+
+.site-header *,
+.page-intro *,
+.site-card h1,
+.site-card h2,
+.site-card h3,
+.site-card label,
+.pdn-dialog h3 {
   text-transform: none !important;
   letter-spacing: normal !important;
+}
+
+.site-header .brand-name {
+  color: #171c1b !important;
+}
+
+.site-header .brand-tag,
+.site-header .header-contacts {
+  color: #55605d !important;
 }
 
 .site-header button:hover,
@@ -81,17 +101,13 @@ table {
   z-index: auto !important;
 }
 
-.site-header {
-  color: #f8fafc !important;
-}
-
 .site-header button.site-toggle-btn,
 .site-card button.host-submit-btn,
 .site-card button.diag-btn,
 .site-card button.link-btn,
 .pdn-dialog button.host-submit-btn {
   padding: 8px 14px !important;
-  border: 1px solid #94a3b8 !important;
+  border: 1px solid #8b9492 !important;
   text-transform: none !important;
   letter-spacing: normal !important;
   font-family: system-ui, sans-serif !important;
@@ -100,17 +116,19 @@ table {
 .site-header button.site-toggle-btn {
   background: #dc2626 !important;
   color: #ffffff !important;
+  border-color: #b91c1c !important;
 }
 
 .site-card button.host-submit-btn,
 .pdn-dialog button.host-submit-btn {
   background: var(--site-accent, #1e40af) !important;
   color: #ffffff !important;
+  border-color: transparent !important;
 }
 
 .site-card button.diag-btn {
   background: #ffffff !important;
-  color: #0f172a !important;
+  color: #171c1b !important;
 }
 
 .site-card button.link-btn {
@@ -128,13 +146,13 @@ table {
   box-sizing: border-box !important;
   width: 100% !important;
   background: #ffffff !important;
-  color: #0f172a !important;
-  border: 1px solid #94a3b8 !important;
+  color: #171c1b !important;
+  border: 1px solid #8b9492 !important;
 }
 
 .site-card .consent-row input[type="checkbox"] {
   width: 20px !important;
   height: 20px !important;
   background: #ffffff !important;
-  border: 1px solid #64748b !important;
+  border: 1px solid #6a7471 !important;
 }

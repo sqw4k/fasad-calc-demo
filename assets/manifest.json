@@ -1,8 +1,8 @@
 {
   "schema_version": "2.4",
-  "catalog_url": "catalog_core.3d7aa760817b.json",
-  "sha256": "3d7aa760817bda09f23b8d10d3d58df20368db9ae7e8b7e2d26a7ca327e86783",
-  "updated_at": "2026-12-05T22:43:24+03:00",
+  "catalog_url": "catalog_core.6734ca147c8c.json",
+  "sha256": "6734ca147c8c975a35809fcfa086f04c97fd33ce989d4baef018db540e43eb5f",
+  "updated_at": "2026-12-05T23:35:43+03:00",
   "company": "Акрил-Фасад Тест (Полигон №1)",
   "materials_count": 70
 }
