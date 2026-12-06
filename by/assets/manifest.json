@@ -1,8 +1,8 @@
 {
   "schema_version": "2.4",
-  "catalog_url": "catalog_core.ffce7ba87f4f.json",
-  "sha256": "ba7e480c93bc2b672cb545d5c55a49cea995fac2cde9dd6c0f6a667cb299707d",
-  "updated_at": "2026-12-06T13:44:25+03:00",
+  "catalog_url": "catalog_core.4d9fa276f1f4.json",
+  "sha256": "530e795e1991bc7ccb2c0a99edb9da705711b758c6535a16b9fec414c4f61993",
+  "updated_at": "2026-12-06T14:24:35+03:00",
   "company": "Альянс-Фасад",
   "materials_count": 18
 }

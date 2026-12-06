@@ -1,8 +1,8 @@
 {
   "schema_version": "2.4",
-  "catalog_url": "catalog_core.4c73dfbb8f8f.json",
-  "sha256": "47db07e4d0158630e2ccb51e088ab830f02f20ef91c211878e2e881418b40049",
-  "updated_at": "2026-12-06T13:44:20+03:00",
+  "catalog_url": "catalog_core.bbfe8c22b672.json",
+  "sha256": "1558937d077c6cb0995d92d2f561af03e0a528e1e11f591c6d5cfc3260eae69a",
+  "updated_at": "2026-12-06T14:24:30+03:00",
   "company": "Акрил-Фасад",
   "materials_count": 76
 }

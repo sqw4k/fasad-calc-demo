@@ -131,7 +131,7 @@ button, input, select, textarea {
   white-space: nowrap;
 }
 
-.header-phone:hover {
+a.header-phone:hover {
   color: var(--site-accent, #1e40af);
 }
 
