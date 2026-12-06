@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="format-detection" content="telephone=no" />
+    <title>Крашеные фасады МДФ на заказ — Альянс-Фасад</title>
+    <style id="site-brand-theme">
+      :root {
+        --site-accent: #4C5740;
+        --site-accent-soft: #F7F4EE;
+      }
+    </style>
+    <link rel="stylesheet" href="./styles.css" />
+    <!-- Hostile client CSS is ON in qa mode and OFF by default in showcase mode -->
+    <link id="hostile-css" rel="stylesheet" href="./hostile.css" media="not all" />
+    <!-- 1-line widget embed (same-origin, zero external CDN) -->
+    <script src="./assets/widget.iife.js" defer></script>
+  </head>
+  <body data-page-mode="showcase" data-jurisdiction="BY">
+    <header class="site-header">
+      <div class="site-container header-inner">
+        <div class="brand-mark">
+          <span class="brand-logo" aria-hidden="true"><img src="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2080%2036%22%20width%3D%2280%22%20height%3D%2236%22%3E%3Crect%20x%3D%221%22%20y%3D%221%22%20width%3D%2234%22%20height%3D%2234%22%20rx%3D%226%22%20fill%3D%22%234C5740%22%2F%3E%3Crect%20x%3D%227%22%20y%3D%227%22%20width%3D%2222%22%20height%3D%2222%22%20rx%3D%222%22%20fill%3D%22none%22%20stroke%3D%22%23FFFFFF%22%20stroke-width%3D%222.2%22%2F%3E%3Crect%20x%3D%2212%22%20y%3D%2212%22%20width%3D%2212%22%20height%3D%2212%22%20rx%3D%221%22%20fill%3D%22%23F7F4EE%22%20opacity%3D%220.92%22%2F%3E%3Ctext%20x%3D%2244%22%20y%3D%2224%22%20font-family%3D%22EngCalcInter%22%20font-size%3D%2218%22%20font-weight%3D%22700%22%20fill%3D%22%2320231E%22%3EAL%3C%2Ftext%3E%3C%2Fsvg%3E" alt="" width="30" height="30" /></span>
+          <div class="brand-text">
+            <strong class="brand-name">Альянс-Фасад</strong>
+            <span class="brand-tag">Онлайн-расчёт и заказ фасадов МДФ</span>
+          </div>
+        </div>
+        <div class="header-contacts"><a id="header-phone" class="header-phone" href="tel:+375296204826">+375 (29) 620-48-26</a></div>
+        <div class="header-actions" hidden>
+          <button
+            type="button"
+            id="toggle-hostile-css"
+            class="site-toggle-btn"
+            aria-pressed="false"
+          >
+            Враждебный CSS заказчика: ВЫКЛ (Обычный CSS)
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="site-container site-main">
+      <!-- Editorial Atelier Intro & Architectural Specs Index -->
+      <section class="page-intro" aria-labelledby="hero-title">
+        <div class="page-intro-head">
+          <h1 id="hero-title" class="site-h1">Расчёт крашеных фасадов МДФ</h1>
+          <p class="site-lead">Выберите декор, габариты и обработку — чертёж с присадкой и стоимость обновляются сразу.</p>
+        </div>
+        <dl class="specs-grid">
+          <div class="spec-item">
+            <dt>Толщина плиты</dt>
+            <dd><span class="spec-nowrap">19 мм МДФ</span></dd>
+          </div>
+          <div class="spec-item">
+            <dt>Габариты</dt>
+            <dd>150–1200 × <span class="spec-nowrap">150–2780 мм</span></dd>
+          </div>
+          <div class="spec-item">
+            <dt>Ассортимент</dt>
+            <dd>4 серии (18 декоров)</dd>
+          </div>
+          <div class="spec-item">
+            <dt>Срок выпуска</dt>
+            <dd><span class="spec-nowrap">от 14 рабочих дней</span></dd>
+          </div>
+        </dl>
+      </section>
+
+      <!-- 1-tag Web Component Embed -->
+      <section class="widget-section" aria-label="Инженерный 2D-калькулятор">
+        <eng-calc-widget
+          id="facade-calculator"
+          manifest-url="./assets/manifest.json"
+          assets-base-url="./assets/"
+          target-form-field="calc_spec"
+          currency="BYN"
+        ></eng-calc-widget>
+      </section>
+
+      <!-- Two-Column External Host Lead Form -->
+      <section class="site-section lead-section" aria-labelledby="lead-form-title">
+        <div class="section-head">
+          <h2 id="lead-form-title" class="site-h2">Отправить спецификацию на расчет технологу</h2>
+          <p class="site-muted">
+            Оставьте контакты — текущая спецификация и параметры расчета из калькулятора автоматически прикрепятся к заявке.
+          </p>
+        </div>
+
+        <div class="lead-layout">
+          <aside class="lead-spec-summary" id="lead-spec-summary" aria-live="polite">
+            <div class="lead-spec-head">
+              <h3 class="lead-spec-title">Спецификация к заявке</h3>
+              <span class="lead-spec-mode" id="lead-spec-mode">Черновик</span>
+            </div>
+            <ul id="lead-spec-items" class="lead-spec-items">
+              <li class="lead-spec-empty">Загрузка параметров из калькулятора…</li>
+            </ul>
+            <dl class="lead-spec-metrics">
+              <div>
+                <dt>Площадь</dt>
+                <dd id="lead-spec-area">—</dd>
+              </div>
+              <div>
+                <dt>Вес</dt>
+                <dd id="lead-spec-weight">—</dd>
+              </div>
+              <div>
+                <dt>Срок</dt>
+                <dd id="lead-spec-lead">—</dd>
+              </div>
+            </dl>
+            <div class="lead-spec-total-row">
+              <span>Итого по расчёту</span>
+              <strong id="lead-spec-total" class="lead-spec-total">—</strong>
+            </div>
+          </aside>
+
+          <div class="lead-form-col">
+            <form id="host-lead-form" class="host-form" method="post" action="#lead-preview">
+              <input type="hidden" id="calc-spec-hidden" name="calc_spec" value="" />
+
+              <div class="host-form-grid">
+                <div class="host-field">
+                  <label for="lead-name">Ваше имя <span aria-hidden="true">*</span></label>
+                  <input
+                    id="lead-name"
+                    name="client_name"
+                    type="text"
+                    autocomplete="name"
+                    required
+                    placeholder="Иван Петров"
+                  />
+                </div>
+
+                <div class="host-field">
+                  <label for="lead-phone">Телефон / Telegram <span aria-hidden="true">*</span></label>
+                  <input
+                    id="lead-phone"
+                    name="client_phone"
+                    type="tel"
+                    autocomplete="tel"
+                    inputmode="tel"
+                    required
+                    placeholder="+375 (29) 123-45-67"
+                  />
+                </div>
+              </div>
+
+              <div class="host-field">
+                <label for="lead-comment">Комментарий к заказу (опционально)</label>
+                <textarea
+                  id="lead-comment"
+                  name="client_comment"
+                  rows="2"
+                  placeholder="Например: нужна доставка в Минск, фрезеровка по эскизу"
+                ></textarea>
+              </div>
+
+              <div class="consent-row">
+                <input id="lead-consent" name="pdn_consent" type="checkbox" required />
+                <label for="lead-consent">
+                  Я согласен(на) на обработку и трансграничную передачу персональных данных в соответствии с
+                  <button type="button" id="open-pdn-policy" class="link-btn">
+                    Политикой обработки ПДн (Закон РБ № 99&#8209;З)
+                  </button>
+                </label>
+              </div>
+
+              <button type="submit" id="host-submit-btn" class="host-submit-btn">
+                Отправить заявку с текущей спецификацией
+              </button>
+              <p id="host-form-error" class="host-form-error" role="alert" hidden></p>
+            </form>
+
+            <div id="lead-payload-preview" class="payload-preview" hidden aria-live="polite">
+              <h3>Подтверждение заявки</h3>
+              <div id="lead-confirm-card" class="lead-confirm-card" hidden></div>
+              <details id="lead-json-details" class="lead-json-details">
+                <summary>Технические данные заявки (JSON)</summary>
+                <pre id="lead-payload-json"></pre>
+              </details>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Architectural PDF Document Registry -->
+      <section class="site-section samples-section" aria-labelledby="samples-title">
+        <div class="section-head">
+          <h2 id="samples-title" class="site-h2">Прайс-листы и технические паспорта (PDF)</h2>
+          <p class="site-muted">
+            Актуальные прайс-листы для партнеров и технические паспорта серий в формате PDF.
+          </p>
+        </div>
+        <div class="samples-grid">
+          <a class="sample-card" href="./samples/datasheet_ALN-PRY-GLY-GLS-85BC.pdf" target="_blank" rel="noopener">
+            <div class="sample-card-info">
+              <strong>Технический лист · глянец стандарт</strong>
+              <span class="sample-card-desc">Арт. ALN-PRY-GLY-GLS-85BC · Одностраничный паспорт серии, допуски станка, схема присадки и QR</span>
+            </div>
+            <span class="sample-card-badge" aria-hidden="true">PDF ↗</span>
+          </a>
+          <a class="sample-card" href="./samples/datasheet_ALN-PRY-MATOVYE-MAT.pdf" target="_blank" rel="noopener">
+            <div class="sample-card-info">
+              <strong>Технический лист · матовые</strong>
+              <span class="sample-card-desc">Арт. ALN-PRY-MATOVYE-MAT · Одностраничный паспорт серии, допуски станка, схема присадки и QR</span>
+            </div>
+            <span class="sample-card-badge" aria-hidden="true">PDF ↗</span>
+          </a>
+          <a class="sample-card" href="./samples/pricebook_dealer-minsk-opt.pdf" target="_blank" rel="noopener">
+            <div class="sample-card-info">
+              <strong>Оптовый прайс-лист · Оптовый прайс (Минск, BYN)</strong>
+              <span class="sample-card-desc">Актуальная сетка цен в BYN, свотчи декоров, оглавление и QR-ссылки на расчёт</span>
+            </div>
+            <span class="sample-card-badge" aria-hidden="true">PDF ↗</span>
+          </a>
+          <a class="sample-card" href="./samples/pricebook_dealer-minsk-retail.pdf" target="_blank" rel="noopener">
+            <div class="sample-card-info">
+              <strong>Розничный каталог · Розничный салон (РБ, BYN)</strong>
+              <span class="sample-card-desc">Актуальная сетка цен в BYN, свотчи декоров, оглавление и QR-ссылки на расчёт</span>
+            </div>
+            <span class="sample-card-badge" aria-hidden="true">PDF ↗</span>
+          </a>
+          <a class="sample-card" href="./samples/pricebook_dealer-moscow-rub.pdf" target="_blank" rel="noopener">
+            <div class="sample-card-info">
+              <strong>Розничный каталог · Партнёр Москва (RUB)</strong>
+              <span class="sample-card-desc">Актуальная сетка цен в RUB, свотчи декоров, оглавление и QR-ссылки на расчёт</span>
+            </div>
+            <span class="sample-card-badge" aria-hidden="true">PDF ↗</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- Collapsible Mobile QA Diagnostic Panel -->
+      <details class="site-section diag-panel" id="diag-panel" hidden>
+        <summary class="diag-summary">
+          Диагностическая панель (для живого теста iOS Safari / Telegram WKWebView / Android)
+        </summary>
+        <div class="diag-body">
+          <div class="diag-grid">
+            <div class="diag-item">
+              <span class="diag-label">Статус lazy pdfmake:</span>
+              <strong id="diag-pdf-status">idle</strong>
+            </div>
+            <div class="diag-item">
+              <span class="diag-label">Время генерации PDF:</span>
+              <strong id="diag-pdf-gen">—</strong>
+            </div>
+            <div class="diag-item">
+              <span class="diag-label">Режим скачивания PDF:</span>
+              <strong id="diag-delivery-mode">—</strong>
+            </div>
+            <div class="diag-item">
+              <span class="diag-label">Офлайн fallback:</span>
+              <strong id="diag-fallback">Нет (онлайн)</strong>
+            </div>
+          </div>
+
+          <div class="diag-assets">
+            <strong>Загруженные ассеты (PerformanceResourceTiming):</strong>
+            <ul id="diag-assets-list"></ul>
+          </div>
+
+          <div class="diag-actions">
+            <button type="button" id="diag-refresh-btn" class="diag-btn">
+              Обновить метрики ассетов
+            </button>
+            <button type="button" id="diag-sim-500-btn" class="diag-btn diag-btn-warn">
+              Симулировать сбой сети (HTTP 500 → localStorage last-good)
+            </button>
+          </div>
+        </div>
+      </details>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-container">
+        <span>Альянс-Фасад · Онлайн-калькулятор крашеных фасадов МДФ</span>
+      </div>
+    </footer>
+
+    <!-- Native <dialog> for Privacy Policy (BY) with declarative light-dismiss -->
+    <dialog id="pdn-dialog" class="pdn-dialog" closedby="any" aria-labelledby="pdn-dialog-title">
+      <h3 id="pdn-dialog-title" tabindex="-1">Политика обработки персональных данных (Закон РБ № 99&#8209;З)</h3>
+      <p>
+        Расчет стоимости и генерация PDF-КП выполняются локально в браузере пользователя.
+        Персональные данные (имя, телефон) передаются исключительно в штатную форму заказчика
+        после вашего явного согласия (чекбокс).
+      </p>
+      <p>
+        При использовании внешних облачных форм (Tilda) или мессенджеров (Telegram) осуществляется трансграничная передача данных в соответствии со ст. 9 Закона Республики Беларусь № 99&#8209;З.
+      </p>
+      <button type="button" id="close-pdn-dialog" class="host-submit-btn">Закрыть</button>
+    </dialog>
+
+    <script src="./demo.js" defer></script>
+  </body>
+</html>

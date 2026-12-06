@@ -1,0 +1,413 @@
+{
+  "meta": {
+    "schema_version": "2.4",
+    "company": "Альянс-Фасад",
+    "vertical": "furniture_facade",
+    "currency_base": "BYN",
+    "exchange_rates": {
+      "BYN": 1.0,
+      "RUB": 29.7,
+      "USD": 0.3125,
+      "EUR": 0.289
+    },
+    "rates_source": "offline_fixed",
+    "rates_fetched_at": "2026-12-06T13:44:25+03:00",
+    "updated_at": "2026-12-06T13:44:25+03:00",
+    "branding": {
+      "accent_color": "#4C5740",
+      "accent_text_color": "#FFFFFF",
+      "surface_color": "#F7F4EE",
+      "logo_svg_data_uri": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2080%2036%22%20width%3D%2280%22%20height%3D%2236%22%3E%3Crect%20x%3D%221%22%20y%3D%221%22%20width%3D%2234%22%20height%3D%2234%22%20rx%3D%226%22%20fill%3D%22%234C5740%22%2F%3E%3Crect%20x%3D%227%22%20y%3D%227%22%20width%3D%2222%22%20height%3D%2222%22%20rx%3D%222%22%20fill%3D%22none%22%20stroke%3D%22%23FFFFFF%22%20stroke-width%3D%222.2%22%2F%3E%3Crect%20x%3D%2212%22%20y%3D%2212%22%20width%3D%2212%22%20height%3D%2212%22%20rx%3D%221%22%20fill%3D%22%23F7F4EE%22%20opacity%3D%220.92%22%2F%3E%3Ctext%20x%3D%2244%22%20y%3D%2224%22%20font-family%3D%22EngCalcInter%22%20font-size%3D%2218%22%20font-weight%3D%22700%22%20fill%3D%22%2320231E%22%3EAL%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "disclaimer": "Предварительный расчёт стоимости с учётом НДС по действующему прайс-листу. Не является публичной офертой. Актуален 5 рабочих дней.",
+      "phone": "+375 (29) 620-48-26",
+      "website": null,
+      "manager_note": "При заказе общей площадью менее 1,0 м² применяется фиксированная доплата за малый объём (рассчитывается автоматически в выбранной валюте). Цены указаны с НДС."
+    }
+  },
+  "rounding": {
+    "minor_unit_scale": 100,
+    "mode": "half_up",
+    "step_minor_units": 1,
+    "apply_at": "line_item"
+  },
+  "rules": {
+    "min_area_m2": 0.0,
+    "width_mm": {
+      "min": 150,
+      "max": 1200,
+      "step": 1
+    },
+    "height_mm": {
+      "min": 150,
+      "max": 2780,
+      "step": 1
+    },
+    "oversize_height_mm": 2100,
+    "oversize_surcharge_pct": 0.0,
+    "surcharge_order": "before_dealer_discount",
+    "volume_discounts": [],
+    "min_order_total": null,
+    "small_order_threshold_m2": 1.0,
+    "small_order_surcharge": 50.0,
+    "apply_dealer_multiplier_to_order_fees": true
+  },
+  "geometry": {
+    "facade_cutout": {
+      "type": "showcase_window",
+      "min_frame_stile_mm": 55,
+      "min_facade_width_for_cutout_mm": 250,
+      "min_facade_height_for_cutout_mm": 300,
+      "corner_radius_mm": 4,
+      "option_id": "showcase_seal",
+      "glass_deduction_mm": null
+    },
+    "hinge_cups": {
+      "edge_inset_mm": 22,
+      "top_bottom_offset_mm": 100,
+      "cup_diameter_mm": 35,
+      "option_id": "hinge_cup",
+      "count_by_height_mm": [
+        {
+          "max_height_mm": 900,
+          "count": 2
+        },
+        {
+          "max_height_mm": 1600,
+          "count": 3
+        },
+        {
+          "max_height_mm": 2100,
+          "count": 4
+        },
+        {
+          "max_height_mm": 2780,
+          "count": 5
+        }
+      ]
+    },
+    "fefco_dieline_params": null
+  },
+  "materials": [
+    {
+      "sku": "ALN-PRY-MATOVYE-MAT",
+      "category": "ПРЯМЫЕ",
+      "name": "матовые",
+      "price_m2": 180.0,
+      "hex": "#E9E5DC",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 14,
+      "thickness_mm": 19,
+      "finish": "Мат"
+    },
+    {
+      "sku": "ALN-PRY-GLY-GLS-85BC",
+      "category": "ПРЯМЫЕ",
+      "name": "глянец стандарт",
+      "price_m2": 266.0,
+      "hex": "#F5F3EE",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 14,
+      "thickness_mm": 19,
+      "finish": "Глянец"
+    },
+    {
+      "sku": "ALN-PRY-GLY-GLS-0EA5",
+      "category": "ПРЯМЫЕ",
+      "name": "глянец ультра",
+      "price_m2": 413.0,
+      "hex": "#F5F3EE",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 14,
+      "thickness_mm": 19,
+      "finish": "Глянец"
+    },
+    {
+      "sku": "ALN-FRE-FAS-MAT-C5C4",
+      "category": "ФРЕЗЕРОВАННЫЕ ПО ЭСКИЗАМ ЗАКАЗЧИКА",
+      "name": "Фасад с интегрированной ручкой",
+      "price_m2": 221.0,
+      "hex": "#E9E5DC",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 14,
+      "thickness_mm": 19,
+      "finish": "Мат"
+    },
+    {
+      "sku": "ALN-FRE-FAS-GLS-383B",
+      "category": "ФРЕЗЕРОВАННЫЕ ПО ЭСКИЗАМ ЗАКАЗЧИКА",
+      "name": "Фасад с интегрированной ручкой",
+      "price_m2": 286.0,
+      "hex": "#F5F3EE",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 14,
+      "thickness_mm": 19,
+      "finish": "Глянец"
+    },
+    {
+      "sku": "ALN-FRE-FAS-MAT-5789",
+      "category": "ФРЕЗЕРОВАННЫЕ ПО ЭСКИЗАМ ЗАКАЗЧИКА",
+      "name": "Фасад классический",
+      "price_m2": 295.0,
+      "hex": "#E9E5DC",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 14,
+      "thickness_mm": 19,
+      "finish": "Мат"
+    },
+    {
+      "sku": "ALN-FRE-FAS-GLS-2AAD",
+      "category": "ФРЕЗЕРОВАННЫЕ ПО ЭСКИЗАМ ЗАКАЗЧИКА",
+      "name": "Фасад классический",
+      "price_m2": 339.0,
+      "hex": "#F5F3EE",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 14,
+      "thickness_mm": 19,
+      "finish": "Глянец"
+    },
+    {
+      "sku": "ALN-FRE-FAS-MAT-ED40",
+      "category": "ФРЕЗЕРОВАННЫЕ ПО ЭСКИЗАМ ЗАКАЗЧИКА",
+      "name": "Фасад неоклассик, узкая рамка",
+      "price_m2": 310.0,
+      "hex": "#E9E5DC",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 14,
+      "thickness_mm": 19,
+      "finish": "Мат"
+    },
+    {
+      "sku": "ALN-FRE-FAS-MAT-05C3",
+      "category": "ФРЕЗЕРОВАННЫЕ ПО ЭСКИЗАМ ЗАКАЗЧИКА",
+      "name": "Фасад типа АСТИ, СОРРЕНТО",
+      "price_m2": 339.0,
+      "hex": "#E9E5DC",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 14,
+      "thickness_mm": 19,
+      "finish": "Мат"
+    },
+    {
+      "sku": "ALN-FRE-FAS-GLS-5693",
+      "category": "ФРЕЗЕРОВАННЫЕ ПО ЭСКИЗАМ ЗАКАЗЧИКА",
+      "name": "Фасад типа АСТИ, СОРРЕНТО",
+      "price_m2": 413.0,
+      "hex": "#F5F3EE",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 14,
+      "thickness_mm": 19,
+      "finish": "Глянец"
+    },
+    {
+      "sku": "ALN-FRE-FAS-MAT-FEDF",
+      "category": "ФРЕЗЕРОВАННЫЕ ПО ЭСКИЗАМ ЗАКАЗЧИКА",
+      "name": "Фасад со штапиком",
+      "price_m2": 384.0,
+      "hex": "#E9E5DC",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 14,
+      "thickness_mm": 19,
+      "finish": "Мат"
+    },
+    {
+      "sku": "ALN-VITRINA-MAT-9415",
+      "category": "ВИТРИНЫ ФРЕЗЕРОВАННЫЕ ПО ЭСКИЗАМ ЗАКАЗЧИКА",
+      "name": "Витрина прямая",
+      "price_m2": 230.0,
+      "hex": "#E9E5DC",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 14,
+      "thickness_mm": 19,
+      "finish": "Мат"
+    },
+    {
+      "sku": "ALN-VITRINA-GLS-CE12",
+      "category": "ВИТРИНЫ ФРЕЗЕРОВАННЫЕ ПО ЭСКИЗАМ ЗАКАЗЧИКА",
+      "name": "Витрина прямая",
+      "price_m2": 266.0,
+      "hex": "#F5F3EE",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 14,
+      "thickness_mm": 19,
+      "finish": "Глянец"
+    },
+    {
+      "sku": "ALN-VITRINA-MAT-4523",
+      "category": "ВИТРИНЫ ФРЕЗЕРОВАННЫЕ ПО ЭСКИЗАМ ЗАКАЗЧИКА",
+      "name": "Витрина классика",
+      "price_m2": 354.0,
+      "hex": "#E9E5DC",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 14,
+      "thickness_mm": 19,
+      "finish": "Мат"
+    },
+    {
+      "sku": "ALN-VITRINA-GLS-DCA1",
+      "category": "ВИТРИНЫ ФРЕЗЕРОВАННЫЕ ПО ЭСКИЗАМ ЗАКАЗЧИКА",
+      "name": "Витрина классика",
+      "price_m2": 413.0,
+      "hex": "#F5F3EE",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 14,
+      "thickness_mm": 19,
+      "finish": "Глянец"
+    },
+    {
+      "sku": "ALN-VITRINA-MAT-F10C",
+      "category": "ВИТРИНЫ ФРЕЗЕРОВАННЫЕ ПО ЭСКИЗАМ ЗАКАЗЧИКА",
+      "name": "Витрина неоклассика",
+      "price_m2": 413.0,
+      "hex": "#E9E5DC",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 14,
+      "thickness_mm": 19,
+      "finish": "Мат"
+    },
+    {
+      "sku": "ALN-3D-MATOVYE-MAT",
+      "category": "3D",
+      "name": "матовые",
+      "price_m2": 413.0,
+      "hex": "#E9E5DC",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 14,
+      "thickness_mm": 19,
+      "finish": "Мат"
+    },
+    {
+      "sku": "ALN-3D-GLYA-GLS-D1DD",
+      "category": "3D",
+      "name": "глянцевые",
+      "price_m2": 472.0,
+      "hex": "#F5F3EE",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 14,
+      "thickness_mm": 19,
+      "finish": "Глянец"
+    }
+  ],
+  "options": [
+    {
+      "id": "hinge_cup",
+      "name": "Фрезеровка отверстий под петлю ∅35",
+      "unit": "pcs",
+      "price": 3.5,
+      "exclusive_group": null,
+      "min_height_mm": null,
+      "max_thickness_mm": null,
+      "excluded_categories": [],
+      "applicable_categories": [],
+      "lead_time_delta_days": 0
+    },
+    {
+      "id": "showcase_seal",
+      "name": "Уплотнитель для витрин (по периметру)",
+      "unit": "lm_perimeter",
+      "price": 5.0,
+      "exclusive_group": null,
+      "min_height_mm": null,
+      "max_thickness_mm": null,
+      "excluded_categories": [],
+      "applicable_categories": [
+        "ВИТРИНЫ ФРЕЗЕРОВАННЫЕ ПО ЭСКИЗАМ ЗАКАЗЧИКА"
+      ],
+      "lead_time_delta_days": 0
+    },
+    {
+      "id": "second_side",
+      "name": "Покраска второй стороны",
+      "unit": "pct_material",
+      "price": 50.0,
+      "exclusive_group": null,
+      "min_height_mm": null,
+      "max_thickness_mm": null,
+      "excluded_categories": [],
+      "applicable_categories": [],
+      "lead_time_delta_days": 0
+    },
+    {
+      "id": "thickness_22mm",
+      "name": "Увеличение толщины с 19 мм до 22 мм",
+      "unit": "m2",
+      "price": 9.0,
+      "exclusive_group": null,
+      "min_height_mm": null,
+      "max_thickness_mm": 21,
+      "excluded_categories": [],
+      "applicable_categories": [],
+      "lead_time_delta_days": 0
+    },
+    {
+      "id": "patina",
+      "name": "Патинирование фасадов",
+      "unit": "m2",
+      "price": 50.0,
+      "exclusive_group": null,
+      "min_height_mm": null,
+      "max_thickness_mm": null,
+      "excluded_categories": [],
+      "applicable_categories": [],
+      "lead_time_delta_days": 0
+    },
+    {
+      "id": "integrated_handle",
+      "name": "Фрезеровка интегрированной ручки",
+      "unit": "lm_width",
+      "price": 20.0,
+      "exclusive_group": null,
+      "min_height_mm": null,
+      "max_thickness_mm": null,
+      "excluded_categories": [
+        "ВИТРИНЫ ФРЕЗЕРОВАННЫЕ ПО ЭСКИЗАМ ЗАКАЗЧИКА",
+        "3D"
+      ],
+      "applicable_categories": [],
+      "lead_time_delta_days": 0
+    },
+    {
+      "id": "tensioner_milling",
+      "name": "Фрезеровка под выравниватель",
+      "unit": "item",
+      "price": 24.0,
+      "exclusive_group": null,
+      "min_height_mm": 2000,
+      "max_thickness_mm": null,
+      "excluded_categories": [],
+      "applicable_categories": [],
+      "lead_time_delta_days": 0
+    }
+  ],
+  "dealers": [
+    {
+      "id": "dealer-minsk-opt",
+      "name": "Оптовый прайс (Минск, BYN)",
+      "currency": "BYN",
+      "price_mode": "wholesale_discount",
+      "discount_pct": 10.0,
+      "markup_pct": 0.0,
+      "logo_path": null,
+      "contact": "Минск, отдел оптовых продаж · +375 (29) 620-48-26"
+    },
+    {
+      "id": "dealer-minsk-retail",
+      "name": "Розничный салон (РБ, BYN)",
+      "currency": "BYN",
+      "price_mode": "retail_markup",
+      "discount_pct": 0.0,
+      "markup_pct": 25.0,
+      "logo_path": null,
+      "contact": "Минск, шоурум мебельных фасадов · +375 (29) 620-48-26"
+    },
+    {
+      "id": "dealer-moscow-rub",
+      "name": "Партнёр Москва (RUB)",
+      "currency": "RUB",
+      "price_mode": "retail_markup",
+      "discount_pct": 10.0,
+      "markup_pct": 30.0,
+      "logo_path": null,
+      "contact": "Москва, представительство · +7 (495) 620-48-26"
+    }
+  ]
+}

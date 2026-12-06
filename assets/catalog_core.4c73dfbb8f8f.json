@@ -1,7 +1,7 @@
 {
   "meta": {
     "schema_version": "2.4",
-    "company": "Акрил-Фасад Тест (Полигон №1)",
+    "company": "Акрил-Фасад",
     "vertical": "furniture_facade",
     "currency_base": "RUB",
     "exchange_rates": {
@@ -11,16 +11,16 @@
       "USD": 0.011
     },
     "rates_source": "offline_fixed",
-    "rates_fetched_at": "2026-03-26T10:00:00+03:00",
-    "updated_at": "2026-12-06T01:59:16+03:00",
+    "rates_fetched_at": "2026-12-06T13:44:20+03:00",
+    "updated_at": "2026-12-06T13:44:20+03:00",
     "branding": {
       "accent_color": "#0F766E",
       "accent_text_color": "#FFFFFF",
       "surface_color": "#F4F8F7",
-      "logo_svg_data_uri": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20124%2036%22%20width%3D%22124%22%20height%3D%2236%22%3E%3Crect%20x%3D%221%22%20y%3D%221%22%20width%3D%2234%22%20height%3D%2234%22%20rx%3D%226%22%20fill%3D%22%230F766E%22%2F%3E%3Crect%20x%3D%227%22%20y%3D%227%22%20width%3D%2222%22%20height%3D%2222%22%20rx%3D%222%22%20fill%3D%22none%22%20stroke%3D%22%23FFFFFF%22%20stroke-width%3D%222.2%22%2F%3E%3Crect%20x%3D%2212%22%20y%3D%2212%22%20width%3D%2212%22%20height%3D%2212%22%20rx%3D%221%22%20fill%3D%22%2399F6E4%22%20opacity%3D%220.9%22%2F%3E%3Ctext%20x%3D%2244%22%20y%3D%2224%22%20font-family%3D%22EngCalcInter%22%20font-size%3D%2217%22%20font-weight%3D%22700%22%20fill%3D%22%230F172A%22%3EAF%C2%B7TEST%3C%2Ftext%3E%3C%2Fsvg%3E",
-      "disclaimer": "Тестовый расчет (Полигон №1) по открытой прайсовой сетке. Не является публичной офертой.",
-      "phone": "+7 (495) 000-01-26",
-      "website": "akril-test.demo",
+      "logo_svg_data_uri": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2080%2036%22%20width%3D%2280%22%20height%3D%2236%22%3E%3Crect%20x%3D%221%22%20y%3D%221%22%20width%3D%2234%22%20height%3D%2234%22%20rx%3D%226%22%20fill%3D%22%230F766E%22%2F%3E%3Crect%20x%3D%227%22%20y%3D%227%22%20width%3D%2222%22%20height%3D%2222%22%20rx%3D%222%22%20fill%3D%22none%22%20stroke%3D%22%23FFFFFF%22%20stroke-width%3D%222.2%22%2F%3E%3Crect%20x%3D%2212%22%20y%3D%2212%22%20width%3D%2212%22%20height%3D%2212%22%20rx%3D%221%22%20fill%3D%22%2399F6E4%22%20opacity%3D%220.9%22%2F%3E%3Ctext%20x%3D%2244%22%20y%3D%2224%22%20font-family%3D%22EngCalcInter%22%20font-size%3D%2218%22%20font-weight%3D%22700%22%20fill%3D%22%230F172A%22%3EAF%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "disclaimer": "Предварительный расчёт стоимости по действующему прайс-листу. Не является публичной офертой (ст. 437 ГК РФ). Актуален 5 рабочих дней.",
+      "phone": "+7 (495) 120-48-26",
+      "website": null,
       "manager_note": "Срок изготовления: от 26 раб. дн. (сборные фасады — от 30 раб. дн.). На фасады высотой от 2000 мм рекомендуется натяжитель."
     }
   },
@@ -48,7 +48,8 @@
     "volume_discounts": [],
     "min_order_total": 1600.0,
     "small_order_threshold_m2": null,
-    "small_order_surcharge": 0.0
+    "small_order_surcharge": 0.0,
+    "apply_dealer_multiplier_to_order_fees": true
   },
   "geometry": {
     "facade_cutout": {
@@ -57,7 +58,8 @@
       "min_facade_width_for_cutout_mm": 250,
       "min_facade_height_for_cutout_mm": 300,
       "corner_radius_mm": 4,
-      "option_id": "showcase_cutout"
+      "option_id": "showcase_cutout",
+      "glass_deduction_mm": 133.0
     },
     "hinge_cups": {
       "edge_inset_mm": 22,
@@ -120,9 +122,31 @@
       "finish": "Перламутр мат"
     },
     {
-      "sku": "AKR-FAS-INT-MAT-A3BB",
+      "sku": "AKR-FAS-SPC-MAT-E5AB",
+      "category": "Фасады Браво",
+      "name": "Браво 16,19мм (Спецэффект мат)",
+      "price_m2": 13860.0,
+      "hex": "#5C6773",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 26,
+      "thickness_mm": 19,
+      "finish": "Спецэффект мат"
+    },
+    {
+      "sku": "AKR-FAS-SPC-GLS-490D",
+      "category": "Фасады Браво",
+      "name": "Браво 16,19мм (Спецэффект глянец)",
+      "price_m2": 14648.0,
+      "hex": "#5C6773",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 26,
+      "thickness_mm": 19,
+      "finish": "Спецэффект глянец"
+    },
+    {
+      "sku": "AKR-FAS-INT-MAT-55DA",
       "category": "Фасады с интегрированной ручкой",
-      "name": "Интегра №1, №2, №4, №5. (Мат)",
+      "name": "Интегра №1, №2, №4, №5 (Мат)",
       "price_m2": 12152.0,
       "hex": "#ECEAE4",
       "weight_kg_m2": 14.5,
@@ -131,9 +155,9 @@
       "finish": "Мат"
     },
     {
-      "sku": "AKR-FAS-INT-GLS-CADB",
+      "sku": "AKR-FAS-INT-GLS-E6DC",
       "category": "Фасады с интегрированной ручкой",
-      "name": "Интегра №1, №2, №4, №5. (Глянец)",
+      "name": "Интегра №1, №2, №4, №5 (Глянец)",
       "price_m2": 14301.0,
       "hex": "#F4F7FA",
       "weight_kg_m2": 14.5,
@@ -142,9 +166,9 @@
       "finish": "Глянец"
     },
     {
-      "sku": "AKR-FAS-INT-PRL-E8B7",
+      "sku": "AKR-FAS-INT-PRL-3016",
       "category": "Фасады с интегрированной ручкой",
-      "name": "Интегра №1, №2, №4, №5. (Перламутр мат)",
+      "name": "Интегра №1, №2, №4, №5 (Перламутр мат)",
       "price_m2": 14569.0,
       "hex": "#DDD6CE",
       "weight_kg_m2": 14.5,
@@ -153,9 +177,31 @@
       "finish": "Перламутр мат"
     },
     {
-      "sku": "AKR-FAS-INT-MAT-90BD",
+      "sku": "AKR-FAS-SPC-MAT-44DF",
       "category": "Фасады с интегрированной ручкой",
-      "name": "Интегра эмаль/ручка шпон, 22мм* (Мат)",
+      "name": "Интегра №1, №2, №4, №5 (Спецэффект мат)",
+      "price_m2": 16065.0,
+      "hex": "#5C6773",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 26,
+      "thickness_mm": 19,
+      "finish": "Спецэффект мат"
+    },
+    {
+      "sku": "AKR-FAS-SPC-GLS-8F7D",
+      "category": "Фасады с интегрированной ручкой",
+      "name": "Интегра №1, №2, №4, №5 (Спецэффект глянец)",
+      "price_m2": 18113.0,
+      "hex": "#5C6773",
+      "weight_kg_m2": 14.5,
+      "lead_time_days": 26,
+      "thickness_mm": 19,
+      "finish": "Спецэффект глянец"
+    },
+    {
+      "sku": "AKR-FAS-INT-MAT-9080",
+      "category": "Фасады с интегрированной ручкой",
+      "name": "Интегра эмаль/ручка шпон, 22мм (Мат)",
       "price_m2": 16380.0,
       "hex": "#ECEAE4",
       "weight_kg_m2": 16.8,
@@ -164,9 +210,9 @@
       "finish": "Мат"
     },
     {
-      "sku": "AKR-FAS-INT-GLS-2610",
+      "sku": "AKR-FAS-INT-GLS-9035",
       "category": "Фасады с интегрированной ручкой",
-      "name": "Интегра эмаль/ручка шпон, 22мм* (Глянец)",
+      "name": "Интегра эмаль/ручка шпон, 22мм (Глянец)",
       "price_m2": 17325.0,
       "hex": "#F4F7FA",
       "weight_kg_m2": 16.8,
@@ -175,9 +221,9 @@
       "finish": "Глянец"
     },
     {
-      "sku": "AKR-FAS-INT-PRL-6F94",
+      "sku": "AKR-FAS-INT-PRL-D1C2",
       "category": "Фасады с интегрированной ручкой",
-      "name": "Интегра эмаль/ручка шпон, 22мм* (Перламутр мат)",
+      "name": "Интегра эмаль/ручка шпон, 22мм (Перламутр мат)",
       "price_m2": 18018.0,
       "hex": "#DDD6CE",
       "weight_kg_m2": 16.8,
@@ -665,7 +711,7 @@
       "price_m2": 25594.0,
       "hex": "#ECEAE4",
       "weight_kg_m2": 14.5,
-      "lead_time_days": 30,
+      "lead_time_days": 37,
       "thickness_mm": 19,
       "finish": "Мат"
     },
@@ -676,7 +722,7 @@
       "price_m2": 24696.0,
       "hex": "#C5A27B",
       "weight_kg_m2": 14.5,
-      "lead_time_days": 30,
+      "lead_time_days": 37,
       "thickness_mm": 19,
       "finish": "Шпон ясеня"
     },
@@ -855,6 +901,28 @@
       "lead_time_days": 30,
       "thickness_mm": 22,
       "finish": "Мат"
+    },
+    {
+      "sku": "AKR-SBO-KHELEN-MAT",
+      "category": "Сборные Фасады (покраска с двух сторон)",
+      "name": "Хелен (Мат)",
+      "price_m2": 18530.0,
+      "hex": "#ECEAE4",
+      "weight_kg_m2": 16.8,
+      "lead_time_days": 30,
+      "thickness_mm": 22,
+      "finish": "Мат"
+    },
+    {
+      "sku": "AKR-SBO-KHELEN-GLS",
+      "category": "Сборные Фасады (покраска с двух сторон)",
+      "name": "Хелен (Глянец)",
+      "price_m2": 23112.0,
+      "hex": "#ECEAE4",
+      "weight_kg_m2": 16.8,
+      "lead_time_days": 30,
+      "thickness_mm": 22,
+      "finish": "Глянец"
     }
   ],
   "options": [
@@ -864,7 +932,11 @@
       "unit": "pcs",
       "price": 79.0,
       "exclusive_group": null,
-      "min_height_mm": null
+      "min_height_mm": null,
+      "max_thickness_mm": null,
+      "excluded_categories": [],
+      "applicable_categories": [],
+      "lead_time_delta_days": 0
     },
     {
       "id": "showcase_cutout",
@@ -872,7 +944,11 @@
       "unit": "item",
       "price": 1024.0,
       "exclusive_group": null,
-      "min_height_mm": null
+      "min_height_mm": null,
+      "max_thickness_mm": null,
+      "excluded_categories": [],
+      "applicable_categories": [],
+      "lead_time_delta_days": 0
     },
     {
       "id": "patina_base",
@@ -880,7 +956,11 @@
       "unit": "m2",
       "price": 2835.0,
       "exclusive_group": "patina",
-      "min_height_mm": null
+      "min_height_mm": null,
+      "max_thickness_mm": null,
+      "excluded_categories": [],
+      "applicable_categories": [],
+      "lead_time_delta_days": 4
     },
     {
       "id": "patina_ral",
@@ -888,7 +968,11 @@
       "unit": "m2",
       "price": 3229.0,
       "exclusive_group": "patina",
-      "min_height_mm": null
+      "min_height_mm": null,
+      "max_thickness_mm": null,
+      "excluded_categories": [],
+      "applicable_categories": [],
+      "lead_time_delta_days": 4
     },
     {
       "id": "integrated_handle",
@@ -896,7 +980,13 @@
       "unit": "m2",
       "price": 2205.0,
       "exclusive_group": null,
-      "min_height_mm": null
+      "min_height_mm": null,
+      "max_thickness_mm": null,
+      "excluded_categories": [
+        "Фасады с интегрированной ручкой"
+      ],
+      "applicable_categories": [],
+      "lead_time_delta_days": 0
     },
     {
       "id": "two_colors",
@@ -904,15 +994,65 @@
       "unit": "pct_material",
       "price": 25.0,
       "exclusive_group": null,
-      "min_height_mm": null
+      "min_height_mm": null,
+      "max_thickness_mm": null,
+      "excluded_categories": [],
+      "applicable_categories": [],
+      "lead_time_delta_days": 0
     },
     {
       "id": "back_edge_paint",
       "name": "Покраска с заходом на тыльную сторону 100 мм",
       "unit": "pct_material",
       "price": 20.0,
+      "exclusive_group": "back_paint",
+      "min_height_mm": null,
+      "max_thickness_mm": null,
+      "excluded_categories": [
+        "Сборные Фасады (покраска с двух сторон)"
+      ],
+      "applicable_categories": [],
+      "lead_time_delta_days": 0
+    },
+    {
+      "id": "back_paint_mat",
+      "name": "Тыльная покраска мат",
+      "unit": "m2",
+      "price": 5182.0,
+      "exclusive_group": "back_paint",
+      "min_height_mm": null,
+      "max_thickness_mm": null,
+      "excluded_categories": [
+        "Сборные Фасады (покраска с двух сторон)"
+      ],
+      "applicable_categories": [],
+      "lead_time_delta_days": 6
+    },
+    {
+      "id": "back_paint_gloss",
+      "name": "Тыльная покраска глянец",
+      "unit": "m2",
+      "price": 7080.0,
+      "exclusive_group": "back_paint",
+      "min_height_mm": null,
+      "max_thickness_mm": null,
+      "excluded_categories": [
+        "Сборные Фасады (покраска с двух сторон)"
+      ],
+      "applicable_categories": [],
+      "lead_time_delta_days": 6
+    },
+    {
+      "id": "thickness_22mm",
+      "name": "Увеличение толщины плиты до 22 мм",
+      "unit": "m2",
+      "price": 1481.0,
       "exclusive_group": null,
-      "min_height_mm": null
+      "min_height_mm": null,
+      "max_thickness_mm": 21,
+      "excluded_categories": [],
+      "applicable_categories": [],
+      "lead_time_delta_days": 0
     },
     {
       "id": "high_durability_lacquer",
@@ -920,7 +1060,11 @@
       "unit": "pct_material",
       "price": 20.0,
       "exclusive_group": null,
-      "min_height_mm": null
+      "min_height_mm": null,
+      "max_thickness_mm": null,
+      "excluded_categories": [],
+      "applicable_categories": [],
+      "lead_time_delta_days": 0
     },
     {
       "id": "brass_molding",
@@ -928,7 +1072,11 @@
       "unit": "lm_perimeter",
       "price": 2993.0,
       "exclusive_group": null,
-      "min_height_mm": null
+      "min_height_mm": null,
+      "max_thickness_mm": null,
+      "excluded_categories": [],
+      "applicable_categories": [],
+      "lead_time_delta_days": 0
     },
     {
       "id": "tensioner",
@@ -936,39 +1084,57 @@
       "unit": "item",
       "price": 4883.0,
       "exclusive_group": null,
-      "min_height_mm": 2000
+      "min_height_mm": 2000,
+      "max_thickness_mm": null,
+      "excluded_categories": [],
+      "applicable_categories": [],
+      "lead_time_delta_days": 0
+    },
+    {
+      "id": "pearl_sbornye",
+      "name": "Перламутр (для эмали сборных фасадов)",
+      "unit": "pct_material",
+      "price": 20.0,
+      "exclusive_group": null,
+      "min_height_mm": null,
+      "max_thickness_mm": null,
+      "excluded_categories": [],
+      "applicable_categories": [
+        "Сборные Фасады (покраска с двух сторон)"
+      ],
+      "lead_time_delta_days": 0
     }
   ],
   "dealers": [
     {
       "id": "dealer-retail-ru",
-      "name": "Розничный салон (Москва, k=1.35)",
+      "name": "Розничный салон (Москва)",
       "currency": "RUB",
       "price_mode": "retail_markup",
       "discount_pct": 0.0,
       "markup_pct": 35.0,
       "logo_path": null,
-      "contact": "Москва, тестовый шоурум · +7 (495) 000-01-26"
+      "contact": "Москва, шоурум мебельных фасадов · +7 (495) 120-48-26"
     },
     {
       "id": "dealer-opt-ru",
-      "name": "Оптовый партнёр (РФ, базовый опт)",
+      "name": "Оптовый прайс (РФ)",
       "currency": "RUB",
       "price_mode": "wholesale_discount",
       "discount_pct": 0.0,
       "markup_pct": 0.0,
       "logo_path": null,
-      "contact": "РФ, отдел оптовых продаж (тест) · +7 (495) 000-01-26"
+      "contact": "РФ, отдел оптовых продаж · +7 (495) 120-48-26"
     },
     {
       "id": "dealer-minsk-by",
-      "name": "Дилер Минск (РБ, пересчёт в BYN)",
+      "name": "Дилер Минск (BYN)",
       "currency": "BYN",
       "price_mode": "retail_markup",
       "discount_pct": 10.0,
       "markup_pct": 30.0,
       "logo_path": null,
-      "contact": "Минск, тестовый салон · +375 (29) 000-01-26"
+      "contact": "Минск, салон мебельных фасадов · +375 (29) 120-48-26"
     }
   ]
 }

@@ -4,7 +4,7 @@
   --site-paper: #fbf9f5;
   --site-ink: #1e1d1a;
   --site-muted: #6e6961;
-  --site-subtle: #8c867d;
+  --site-subtle: #6a655d;
   --site-line: #e3ddd3;
   --site-line-soft: #ede8df;
   --site-input-border: #cfc7ba;
@@ -250,6 +250,10 @@ button, input, select, textarea {
   font-size: 0.88rem;
   font-weight: 500;
   color: var(--site-muted);
+}
+
+.spec-nowrap {
+  white-space: nowrap;
 }
 
 /* Seamless widget integration onto warm Atelier canvas */
@@ -527,6 +531,17 @@ button, input, select, textarea {
   opacity: 0.92;
 }
 
+.host-form-error {
+  margin: 0;
+  padding: 10px 14px;
+  border-radius: 6px;
+  background: #fdf2f2;
+  border: 1px solid #f3c4c4;
+  color: #991b1b;
+  font-size: 0.86rem;
+  line-height: 1.4;
+}
+
 .payload-preview {
   margin-top: 16px;
   padding: 16px;
@@ -536,17 +551,123 @@ button, input, select, textarea {
   overflow-x: auto;
 }
 
+.payload-preview.payload-preview-commercial {
+  background: var(--site-paper);
+  color: var(--site-ink);
+  border: 1px solid var(--site-line);
+  border-left: 3px solid var(--site-accent, #1e40af);
+}
+
 .payload-preview h3 {
   margin: 0 0 8px;
   font-size: 0.9rem;
   color: #d6d0c4;
 }
 
-.payload-preview pre {
+.payload-preview.payload-preview-commercial h3 {
+  color: var(--site-ink);
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.lead-confirm-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 0.88rem;
+  color: var(--site-ink);
+}
+
+.lead-confirm-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 6px 12px;
+}
+
+.lead-confirm-num {
+  font-weight: 700;
+  color: var(--site-accent, #1e40af);
+  font-variant-numeric: tabular-nums;
+}
+
+.lead-confirm-contacts {
   margin: 0;
+  color: var(--site-muted);
+  font-size: 0.84rem;
+}
+
+.lead-confirm-list {
+  list-style: none;
+  margin: 0;
+  padding: 8px 0;
+  border-top: 1px solid var(--site-line);
+  border-bottom: 1px solid var(--site-line);
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  font-size: 0.84rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.lead-confirm-list li {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.lead-confirm-total {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 0.92rem;
+}
+
+.lead-confirm-total strong {
+  font-size: 1.15rem;
+  color: var(--site-accent, #1e40af);
+  font-variant-numeric: tabular-nums;
+}
+
+.lead-confirm-note {
+  margin: 0;
+  font-size: 0.8rem;
+  color: var(--site-subtle);
+}
+
+.lead-json-details {
+  margin-top: 10px;
+}
+
+.lead-json-details summary {
+  cursor: pointer;
+  font-size: 0.8rem;
+  color: var(--site-subtle);
+  user-select: none;
+}
+
+.payload-preview:not(.payload-preview-commercial) .lead-json-details summary {
+  color: #b8b2a6;
+  margin-bottom: 6px;
+}
+
+.lead-json-details pre {
+  margin: 8px 0 0;
+  padding: 12px;
+  background: #1e1d1a;
+  color: #efece5;
+  border-radius: 6px;
   font-size: 0.79rem;
   white-space: pre-wrap;
   word-break: break-word;
+  overflow-x: auto;
+}
+
+.payload-preview:not(.payload-preview-commercial) .lead-json-details pre {
+  padding: 0;
+  background: transparent;
 }
 
 /* Architectural PDF document registry (Dinesen / Boffi style) */
@@ -689,6 +810,11 @@ button, input, select, textarea {
   font-size: 0.8rem;
 }
 
+.site-footer span {
+  color: var(--site-subtle);
+  font-size: 0.8rem;
+}
+
 /* Native <dialog> in warm Atelier paper palette with scroll containment */
 .pdn-dialog {
   width: min(520px, calc(100vw - 24px));
@@ -723,6 +849,16 @@ button, input, select, textarea {
   color: var(--site-ink);
 }
 
+.pdn-dialog h3:focus {
+  outline: none;
+}
+
+.pdn-dialog h3:focus-visible {
+  outline: 2px solid var(--site-accent, #1e40af);
+  outline-offset: 2px;
+  border-radius: 3px;
+}
+
 .pdn-dialog p {
   margin: 0 0 12px;
   font-size: 0.9rem;
@@ -745,6 +881,33 @@ button, input, select, textarea {
   .header-contacts {
     font-size: 0.8rem;
   }
+  .header-phone,
+  #header-phone {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 6px 0;
+  }
+  .consent-row {
+    min-height: 44px;
+    align-items: center;
+  }
+  .consent-row input[type="checkbox"] {
+    width: 24px;
+    height: 24px;
+    margin-top: 0;
+  }
+  .consent-row label {
+    min-height: 44px;
+    padding: 6px 0;
+  }
+  #open-pdn-policy {
+    display: inline-block;
+    text-align: left;
+    vertical-align: baseline;
+    min-height: 44px;
+    padding: 10px 0;
+  }
   .site-main {
     gap: 20px;
     padding: 16px 0 84px;
@@ -759,6 +922,7 @@ button, input, select, textarea {
   .specs-grid {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: stretch;
     gap: 0;
     border-top: 1px solid var(--site-line);
     border-bottom: 1px solid var(--site-line);
@@ -815,5 +979,23 @@ button, input, select, textarea {
   .host-field textarea,
   .host-submit-btn {
     min-height: 48px;
+  }
+  .header-phone,
+  #header-phone {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 6px 0;
+  }
+  .consent-row input[type="checkbox"] {
+    width: 24px;
+    height: 24px;
+  }
+  #open-pdn-policy {
+    display: inline-block;
+    text-align: left;
+    vertical-align: baseline;
+    min-height: 44px;
+    padding: 10px 0;
   }
 }

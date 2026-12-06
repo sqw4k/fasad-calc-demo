@@ -77,6 +77,12 @@ table {
   font-family: system-ui, -apple-system, sans-serif !important;
 }
 
+.site-footer,
+.site-footer span {
+  font-size: 0.8rem !important;
+  color: #6a655d !important;
+}
+
 .site-header {
   background: #f6f3ee !important;
   color: #1e1d1a !important;
@@ -178,5 +184,5 @@ table {
   width: 20px !important;
   height: 20px !important;
   background: #ffffff !important;
-  border: 1px solid #8c867d !important;
+  border: 1px solid #6a655d !important;
 }
